@@ -58,7 +58,7 @@ log "New commits detected ($BEFORE → $AFTER), rebuilding..."
 
 # Build Hugo site
 cd "$SITE"
-hugo --minify --baseURL "https://modernworkweekly.com" >> "$LOG" 2>&1
+hugo --minify --cleanDestinationDir --baseURL "https://modernworkweekly.com" >> "$LOG" 2>&1
 log "Hugo build complete"
 
 # Sync to web root — --delete removes stale files when posts are deleted
