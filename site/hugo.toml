@@ -2,6 +2,10 @@ baseURL = "https://modernworkweekly.com"
 languageCode = "en-us"
 title = "Modern Work Weekly"
 
+# Keep hand-made backups (e.g. posts/2026-08-04.md.bak) out of the build so
+# they are not copied into the public web root.
+ignoreFiles = ['\.bak$']
+
 [params]
   author = "Ryan Arbuckle"
   description = "Weekly Microsoft 365 and Modern Work change digest for engineers, architects, and admins."

@@ -25,7 +25,8 @@ Scraped from 30+ Microsoft sources · Drafted by Claude · Published every Tuesd
 |  |  |
 |---|---|
 | ![Technical digest post, with the review-and-send tray open](docs/screenshots/digest-post.png) | ![Executive's Guide](docs/screenshots/exec-guide.png) |
-| ![Key Dates calendar](docs/screenshots/deadlines.png) | |
+
+![Key Dates calendar](docs/screenshots/deadlines.png)
 
 </details>
 
@@ -36,6 +37,8 @@ Scraped from 30+ Microsoft sources · Drafted by Claude · Published every Tuesd
 **Modern Work** is Microsoft's umbrella for identity and access, endpoint and device management, collaboration and productivity, AI and Copilot, employee experience, and security and compliance. Microsoft ships updates across all six continuously.
 
 **Modern Work Weekly** scrapes the official portals across all six, uses the Claude API to draft a structured digest, and publishes it every Tuesday - so engineers can stay current without manually tracking a dozen portals.
+
+Zero Trust is the lens, not a category. Items can carry an optional hidden tag from Microsoft's current Zero Trust vocabulary (Identity, Endpoints, Data, Applications, Infrastructure, Network, AI, SecOps, DevSecOps), so a Copilot DLP change can live under AI & Copilot and still be found as a Data story.
 
 A companion **Executive's Guide** is generated alongside each digest - plain-language briefings for leadership, compliance officers, and IT directors. A **LinkedIn newsletter draft** (long-form, for the Newsletter edition) and a separate **short announcement/teaser post** are also produced, ready to review and post.
 
@@ -118,6 +121,8 @@ Three cron jobs run automatically on a self-hosted LXC:
 | `classification_report.py` | Reads `state/classification_stats.json` and prints per-category totals + fallback rate - quick health check on the classification taxonomy |
 | `generate_search_index.py` | Builds `site/static/search.json` from all published posts - runs automatically at the end of every `digest.py` publish |
 | `generate_graph.py` | Regenerates the Tag Universe globe's data (`site/static/universe/index.html`) from published posts - runs from `weekly-run.sh` right after `digest.py` |
+| `linkedin_only.py` | Regenerates only the LinkedIn newsletter draft, announcement post, and tag candidates for an already-published week, without touching the post, Executive's Guide, or search index |
+| `og-card.html` | Source for the 1200x627 social preview card (`og-card.png`) |
 | `dateutils.py` | Shared date parsing for `scraper.py` and `digest.py` - normalizes the inconsistent date formats across feed types |
 | `deploy.sh` | Pulls latest commits, rebuilds Hugo, and rsyncs to the web root |
 | `weekly-run.sh` | Tuesday cron entrypoint - scrape → draft → push → build & deploy |
@@ -127,7 +132,7 @@ Three cron jobs run automatically on a self-hosted LXC:
 </details>
 
 <details>
-<summary><strong>state/</strong> - Persisted on LXC, gitignored</summary>
+<summary><strong>state/</strong> - Run state written on the LXC (some files committed, some gitignored)</summary>
 
 | File | Description |
 |---|---|
@@ -135,6 +140,8 @@ Three cron jobs run automatically on a self-hosted LXC:
 | `seen_items.json` | Dedup tracker - SHA-256 hashes of all previously seen items |
 | `health_baseline.json` | Known issue titles at last digest publish - used to diff what's new since last week |
 | `weekly_draft_*.json` | Per-run snapshots retained for reference |
+| `classification_stats.json` | Per-run category counts and fallback rate, read by `classification_report.py` |
+| `deadline_candidates.json` | Retirement and GA items flagged for review as possible Key Dates |
 | `archive/` | Pending drafts archived after each publish |
 
 </details>
@@ -185,6 +192,9 @@ Three cron jobs run automatically on a self-hosted LXC:
 | `SETUP.md` | Full initial setup guide - LXC to live site |
 | `WEEKLY_WORKFLOW.md` | Weekly pipeline reference and troubleshooting |
 | `PIPELINE.md` | Claude API and digest pipeline internals |
+| `FRONTEND_HANDOFF.md` | Front-end enhancement plan: design tokens, pillar colors, and sequencing |
+
+Also at the repo root: `MAINTENANCE.md` (day-to-day command reference) and `PROJECT_OVERVIEW.md` (quick re-orientation).
 
 </details>
 
@@ -207,13 +217,12 @@ Three cron jobs run automatically on a self-hosted LXC:
 ## 📋 Requirements
 
 - Python 3.12+ with dependencies from `scraper/requirements.txt`
+- Hugo Extended v0.128+
+- Cloudflare Tunnel configured for your domain
 - `ANTHROPIC_API_KEY` stored in `/opt/modern-work-weekly/.env` on the LXC
 
 > [!IMPORTANT]
 > The API key is never committed to the repo. Store it only in `/opt/modern-work-weekly/.env` on the LXC with `chmod 600`.
-
-- Hugo Extended v0.128+
-- Cloudflare Tunnel configured for your domain
 
 ---
 
