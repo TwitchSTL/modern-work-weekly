@@ -79,9 +79,11 @@ Everything Microsoft ships under the Modern Work umbrella falls into one of six 
 
 ## Modern Work and Zero Trust
 
-Zero Trust isn't a seventh practice area bolted onto the six above. It's the security model underneath all of them: never trust, always verify, assume breach. Microsoft's own Zero Trust guidance organizes around seven technology pillars, identities, endpoints, data, apps, infrastructure, network, and security operations, with an emerging AI pillar showing up in more recent guidance as AI systems themselves become something that needs verifying rather than just something that verifies.
+Zero Trust isn't a seventh practice area bolted onto the six above. It's the security model underneath all of them: never trust, always verify, assume breach. Microsoft's current guidance organizes around seven technologies: identity, endpoints, data, applications, infrastructure, network, and AI. The Zero Trust Workshop adds two more pillars that Microsoft treats as security disciplines instead of technologies: security operations (SecOps) and DevSecOps. AI is now a full pillar with its own workshop, covering agent registration, agent access, and AI detection and response, rather than something still on the horizon.
 
-Most individual Modern Work changes map cleanly onto one or more of those pillars. A Conditional Access policy update is an identities-pillar change. An Intune compliance policy is an endpoints-pillar change. A new Purview DLP rule protecting Copilot output is a data-pillar change that also touches the AI pillar. Thinking in these terms is useful for anyone trying to plan a Zero Trust roadmap rather than just react to individual product announcements.
+Most individual Modern Work changes map cleanly onto one or more of those pillars. A Conditional Access policy update is an identity change. An Intune compliance policy is an endpoints change. A new Purview DLP rule protecting Copilot output is a data change that also touches the AI pillar. A hardening change to a GitHub or Azure DevOps pipeline is a DevSecOps change. Thinking in these terms is useful for anyone trying to plan a Zero Trust roadmap rather than just react to individual product announcements.
+
+Names vary slightly between Microsoft's own pages: the workshop says Devices where Learn says Endpoints, and Learn says Applications. This site follows Learn's wording, and tags items with these names behind the scenes when an item's real substance sits in a different pillar than the practice area it is filed under.
 
 ## Modern Work and Copilot
 

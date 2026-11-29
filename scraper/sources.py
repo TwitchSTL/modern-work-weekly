@@ -757,17 +757,25 @@ DEFAULT_CATEGORY = "Security & Compliance"
 # distinct from general Copilot administration. A single-bucket
 # classification can't represent that; this can.
 #
-# The eight EMPHASIS_TAGS mirror Microsoft's seven official Zero Trust
-# technology pillars (learn.microsoft.com/security/zero-trust/deploy/overview:
-# Identities, Endpoints, Data, Apps, Infrastructure, Network, SecOps) plus
-# "AI", the emerging eighth pillar the Zero Trust Workshop guidance added
-# for security of AI models/datasets — deliberately Microsoft's own
-# vocabulary, not an invented scheme, so it reads the same way to a
-# security-minded visitor as Microsoft's own documentation does.
+# The nine EMPHASIS_TAGS follow Microsoft's current Zero Trust vocabulary
+# (revised 2026-11-29 against learn.microsoft.com/security/zero-trust/deploy/overview
+# and the Zero Trust Workshop delivery guide). Learn now lists seven
+# technologies: Identity, Endpoints, Data, Applications, Infrastructure,
+# Network and AI. The Workshop adds two pillars that Learn maps to security
+# disciplines instead of technologies: SecOps and DevSecOps. AI is no longer
+# "emerging"; it is a full pillar with its own workshop. Where the Workshop
+# says "Devices", we use Learn's "Endpoints". "Apps" was renamed
+# "Applications" to match Learn; "Apps" stays accepted as a legacy alias
+# (see EMPHASIS_LEGACY_ALIASES) because a few already-published items carry
+# it as a hidden marker and the policy is forward-only.
 EMPHASIS_TAGS = [
-    "Identity", "Endpoints", "Data", "Apps", "Infrastructure", "Network",
-    "SecOps", "AI",
+    "Identity", "Endpoints", "Data", "Applications", "Infrastructure",
+    "Network", "AI", "SecOps", "DevSecOps",
 ]
+
+# Old tag name -> current tag name. Accepted by check_emphasis_tags() so
+# already-published markers don't get flagged as unknown.
+EMPHASIS_LEGACY_ALIASES = {"Apps": "Applications"}
 
 # The three CISA Zero Trust Maturity Model cross-cutting capabilities
 # (Microsoft explicitly aligns its own guidance to CISA's model — see
@@ -802,7 +810,7 @@ EMPHASIS_KEYWORDS = {
         "information protection", "data loss", "data governance",
         "retention", "ediscovery", "data lifecycle", "data security",
     ],
-    "Apps": [
+    "Applications": [
         "teams", "sharepoint", "onedrive", "outlook", "exchange",
         "microsoft 365 apps", "office", "app management", "saas",
     ],
@@ -821,6 +829,11 @@ EMPHASIS_KEYWORDS = {
     "AI": [
         "copilot", "ai agent", "agent 365", "shadow ai", "ai gateway",
         "prompt injection", "llm", "generative ai", "mcp",
+    ],
+    "DevSecOps": [
+        "github", "azure devops", "devops", "devsecops", "supply chain",
+        "ci/cd", "pipeline", "source code", "infrastructure as code",
+        "iac", "dependabot", "code scanning", "secret scanning",
     ],
 }
 
