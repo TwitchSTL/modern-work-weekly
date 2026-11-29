@@ -5,6 +5,23 @@
 
 set -euo pipefail
 
+# Heartbeat (healthchecks.io style dead-man's switch). The ping URL is a
+# secret, so it lives in a root-only file on the LXC and never in this repo:
+#   /opt/modern-work-weekly/heartbeat.url   (chmod 600, one line, no suffix)
+# On exit this reports success (base URL) or failure (/fail). If the box is
+# off or cron stops running, no ping arrives and the service alerts after the
+# check's period + grace. If the file is missing, this does nothing.
+HEARTBEAT_FILE="/opt/modern-work-weekly/heartbeat.url"
+heartbeat() {
+    [ -r "$HEARTBEAT_FILE" ] || return 0
+    command -v curl >/dev/null 2>&1 || return 0
+    local base
+    base=$(tr -d '[:space:]' < "$HEARTBEAT_FILE")
+    [ -n "$base" ] || return 0
+    curl -fsS -m 10 --retry 3 -o /dev/null "${base}${1:-}" >/dev/null 2>&1 || true
+}
+trap 'rc=$?; if [ "$rc" -eq 0 ]; then heartbeat; else heartbeat /fail; fi' EXIT
+
 REPO_DIR="/opt/modern-work-weekly/repo"
 SCRAPER_DIR="$REPO_DIR/scraper"
 VENV_DIR="/opt/modern-work-weekly/scraper/.venv"
