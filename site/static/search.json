@@ -1,5 +1,388 @@
 [
   {
+    "title": "ARTEX agentic AI framework actively weaponized by nation-state actors:",
+    "category": "Top 5",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "Six named threat groups, including Salt Typhoon and Onyx Sleet, are using the ARTEX AI pentesting framework to accelerate network recon, credential attacks, and web app exploitation. This is not a theoretical risk. Revie"
+  },
+  {
+    "title": "Copilot Code GA: admin controls, tenant boundary, and M365 Admin Center inventory:",
+    "category": "Top 5",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "Copilot Code apps are now visible in the M365 Admin Center alongside other managed apps, with per-app health metrics, connected service visibility, and admin controls to block or delete any app while preserving its data "
+  },
+  {
+    "title": "CVE-2026-112732: Critical Microsoft Office Visio RCE (CVSS 9.8), already patched in November updates:",
+    "category": "Top 5",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "This Critical RCE in Office Visio was fixed in the November 2026 update cycle but was omitted from the official advisory at the time. No action needed if November updates are deployed; verify patch compliance now for any"
+  },
+  {
+    "title": "Teams sensitivity label inheritance for meeting recordings and notes (January 2027):",
+    "category": "Top 5",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "When admins enable label inheritance in sensitivity label policy, meeting recordings (MP4) and Loop notes automatically inherit the meeting's label, carrying access controls and data handling rules forward. Copilot and a"
+  },
+  {
+    "title": "Agent 365 Business Analytics and Copilot credit spending policies now GA:",
+    "category": "Top 5",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "Hard-limit spending policies can now be scoped by user, group, or shared agent resource in the M365 Admin Center, with delegated budget-owner access through Agent 365 Business Analytics for teams that should not need ful"
+  },
+  {
+    "title": "Create a Copilot Credit Spending Policy",
+    "category": "Identity & Access",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA]  - Spending policies in the M365 Admin Center are hard limits: when a user, group, or shared agent resource hits its cumulative monthly budget, the service stops. Policies can be scoped by identity or resource with ",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Ask the Microsoft Entra Experts AMA - December 2, 11 AM PT",
+    "category": "Identity & Access",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - The Entra product and engineering team, including CPO Yina Arenas, is taking live questions on December 2 covering Ignite 2026 announcements around AI agent security and access-at-scale tooling. Post questions in "
+  },
+  {
+    "title": "Dynamics 365 Customer Insights - Data: Quota and Capacity Usage Dashboard GA",
+    "category": "Identity & Access",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - A new Quota page in Customer Insights - Data centralizes your organization's unified persons entitlement and consumption across all instances in the tenant. Useful if you're managing multiple Customer Insights env"
+  },
+  {
+    "title": "Copilot Managed Runtime and Tenant Boundary Explained",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA]  - Cloud Copilot Code projects run in the Copilot Managed Runtime using compute and a dedicated Git repo, and they remain inside your Microsoft tenant boundary with your org's access and security controls applied. L",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Microsoft Teams: Sensitivity Label Inheritance for Meeting Recordings and Notes",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA - January CY2027]  - When you enable label inheritance in your sensitivity label policy, any labeled meeting automatically applies its label to the MP4 recording and Loop note, and Copilot or agent responses derived ",
+    "emphasis": [
+      "Data"
+    ]
+  },
+  {
+    "title": "Dynamics 365 Sales: AI Data Enrichment Field Configuration and Pre-Rollout Testing",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA]  - Admins can now see which fields the Data Enrichment agent targets per record type, tune the per-field instruction, add or remove fields (up to 40 per record type), and run a test against a sample email or meeting",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Microsoft Teams Rooms: Cloud IntelliFrame Facial Recognition for Hybrid Meetings",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA - February CY2027]  - Teams Rooms on Android with Cloud IntelliFrame will recognize enrolled faces, add them to the meeting roster, and adjust camera framing accordingly. This requires Teams Rooms Pro, organizational",
+    "emphasis": [
+      "Identity"
+    ]
+  },
+  {
+    "title": "Power Automate: AI-Assisted Testing for Desktop Flows (Preview)",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[Preview - GA May CY2027]  - AI-assisted testing auto-generates and maintains test cases for Power Automate desktop flows, updating them as the flow logic changes. Initially US-only environments. Preview begins January 2",
+    "emphasis": [
+      "DevSecOps"
+    ]
+  },
+  {
+    "title": "Microsoft Teams: Open and Collaborate on Pages Directly in Teams (Preview)",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[Preview - January CY2027] - Shared pages in chat or channels can now be opened, edited, and discussed without leaving Teams, in either the main window or a side window. Preview and GA both target January 2027. Low admin"
+  },
+  {
+    "title": "Autopilot in Copilot: Agentic Expense Report Automation via Remote Computer",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - Autopilot in Microsoft Copilot can locate receipts in a user's inbox, enter line items, upload attachments, and pause for user approval on ambiguous charges before submitting an expense report in a third-party web"
+  },
+  {
+    "title": "Copilot Code Apps: Admin Center Inventory, Health, and Connected Services",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - All apps built with Copilot Code appear in the M365 Admin Center's shared app inventory with performance metrics, health alerts, and a view of connected services and their permitted actions. This is your primary g"
+  },
+  {
+    "title": "Copilot Code Admin Controls: Block, Delete, and Audit Apps",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - Admins can block or delete any Copilot Code app from the M365 Admin Center. Blocking disables the app org-wide while keeping data intact and auditable; the app can be unblocked later. Define your approval or revie"
+  },
+  {
+    "title": "Copilot Code: Build Apps from Natural Language Descriptions",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - Copilot Code takes a plain-language prompt and builds an interactive app connected to your work data, honoring org policies in the process. No coding required. Understand that this is a user-initiated capability, "
+  },
+  {
+    "title": "Copilot Code What-If Sliders Demo",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - A walkthrough of a Copilot Code dashboard with interactive what-if sliders updating portfolio metrics, map color coding, and revenue rankings in real time. Demonstrates the complexity of apps end users can build; "
+  },
+  {
+    "title": "Copilot Code Prompt Tips: Specificity Drives Accuracy",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - The more detail a prompt includes - business problem, layout, threshold-based color logic, slider behavior, and calculation rules - the closer the generated app matches the intended output. Surface this guidance t"
+  },
+  {
+    "title": "Agent 365 Business Analytics: Raise Spending Limits Without M365 Admin Access",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - Delegated budget owners can raise team spending limits directly in Agent 365 Business Analytics without needing M365 Admin Center access. This matters for large orgs where finance or department leads should own AI"
+  },
+  {
+    "title": "Agent 365 Business Analytics: Cost Forecasting and Model-Mix Modeling",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - Cost and Forecast in Agent 365 Business Analytics projects month-end AI spend and lets you model the impact of spending caps, expanded access, or a switch to lower-cost models before committing. Use this before Q1"
+  },
+  {
+    "title": "Agent 365 Business Analytics: Identify Top AI Cost Drivers by Service and Model",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - The combined cost view breaks down AI spend by service (GitHub Copilot, Cowork, etc.) and model provider, showing exactly which models each service uses and how that aggregates to total cost. Run this view now to "
+  },
+  {
+    "title": "Copilot Credit Usage: Per-Task Cost Visibility in Copilot",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - Users can open More Actions in Copilot and select Usage Details to see seven days of activity, their monthly limit remaining, and credit cost per task. Simple tasks use fewer credits; complex agent workflows use m"
+  },
+  {
+    "title": "How to Manage Costs for Copilot Studio Agents",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - The Microsoft Copilot harness enables multistep reasoning in Copilot Studio agents, shifting billing toward variable usage-based costs that depend on task complexity and invocation frequency. Cost management for C"
+  },
+  {
+    "title": "Cross-Region Link to Fabric and Update Connection Now Available",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA]  - Dataverse Link to Fabric now supports cross-region connections, so a Dataverse environment in any region can link to a Fabric workspace in any region without requiring co-location. This removes a key architectura",
+    "emphasis": [
+      "Data"
+    ]
+  },
+  {
+    "title": "Dynamics 365 Project Operations: Project-Level Policy Documents for Approvals Agent (Preview)",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[Preview - GA June CY2027] - The Approvals Agent can now use project-specific time, expense, and material policy documents when reviewing submissions, with org-wide policy as the fallback. Preview has been running since "
+  },
+  {
+    "title": "Microsoft 365 Copilot: Customize Citation Copy Behavior",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA - December CY2026] - Users can now choose whether citations are included when copying a Copilot response, via a \"Copy with sources\" toggle that defaults to on. No admin action required; this is a user-level preferenc"
+  },
+  {
+    "title": "Power Automate: Computer Vision for UI Element Detection in Desktop Flows (Preview)",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[Preview - GA March CY2027]  - Desktop flows can now identify UI elements by visual appearance rather than app structure, enabling automation of remote desktop, VDI, Citrix sessions, and custom-drawn interfaces. Preview ",
+    "emphasis": [
+      "DevSecOps"
+    ]
+  },
+  {
+    "title": "Power Automate: AI-Assisted Authoring for Desktop Flows (Preview)",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[Preview - GA April CY2027]  - AI-assisted authoring flags issues during flow construction, explains errors in plain language, and lets makers add or modify steps by describing them in natural language. Preview begins Ja",
+    "emphasis": [
+      "DevSecOps"
+    ]
+  },
+  {
+    "title": "Microsoft 365 Copilot: Enhanced Prompt Categories in Copilot Dashboard",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA - December CY2026] - The Copilot Dashboard's four legacy prompt categories (\"Ask and find,\" \"Catch up,\" \"Draft and brainstorm,\" \"Other\") are replaced by 13 categories and 41 subcategories for M365 Copilot license hol"
+  },
+  {
+    "title": "Dynamics 365 Contact Center: Next Presence for Smooth Representative Transitions",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - When admins enable next presence, service reps can schedule a future status (Away, Do Not Disturb, Offline) while finishing active conversations; the system holds new assignment until all current work items comple"
+  },
+  {
+    "title": "Microsoft 365 Copilot Accounting Skills in Excel and Cowork",
+    "category": "AI & Copilot",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - New accounting capabilities let Copilot assist with account reconciliation, journal entry drafting (accruals, reclassifications, allocations, reversals, recurring entries), and financial performance analysis again"
+  },
+  {
+    "title": "What Defenders Need to Know About ARTEX: Agentic AI Framework Abused by Threat Actors",
+    "category": "Security & Compliance",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA]  - ARTEX is an AI-powered penetration testing framework being actively used by Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate recon, credential attacks, and web app ",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Defending Against ARTEX with Microsoft Perception",
+    "category": "Security & Compliance",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA]  - Microsoft Perception ingests threat intelligence articles and turns them into concrete exposure checks, detection rules, and prioritized remediations. The ARTEX article walks through the full workflow from threat",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Microsoft Named a Leader in 2026 Gartner Magic Quadrant for Email Security",
+    "category": "Security & Compliance",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - Defender for Office 365 earns Leader status in the Gartner MQ for Email Security for the second consecutive year. Useful reference for procurement conversations or board-level security reporting; no configuration "
+  },
+  {
+    "title": "CVE-2026-62840: Critical Linux Kernel Elevation of Privilege (CVSS 7.0)",
+    "category": "Security & Compliance",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA] - A Critical-rated Linux kernel EoP vulnerability published by MSRC. If you manage Linux endpoints or VMs in Azure or Defender for Endpoint-enrolled Linux environments, assess patch availability from your distro ven"
+  },
+  {
+    "title": "PowerPoint: Customizable Presenter View Layout (GA January CY2027)",
+    "category": "Security & Compliance",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "[GA - January CY2027] - Presenter view in PowerPoint will gain controls to reposition and resize speaker notes, set notes text size, and rearrange the slide/notes layout. The existing default layout is preserved unless c"
+  },
+  {
+    "title": "CVE-2026-112732: Critical Microsoft Office Visio RCE - CVSS 9.8",
+    "category": "Action Required",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "Critical · CVSS 9.8 - This RCE was patched in November 2026 updates but omitted from the advisory at the time. If November updates are already deployed org-wide, no further action is needed. Verify patch compliance for a"
+  },
+  {
+    "title": "CVE-2026-62840: Critical Linux Kernel Elevation of Privilege - CVSS 7.0",
+    "category": "Action Required",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "Critical · CVSS 7.0 - Linux kernel EoP vulnerability published by MSRC. Assess patch status across your Defender for Endpoint-enrolled Linux endpoints and Azure Linux VMs; apply distro vendor patches as available."
+  },
+  {
+    "title": "CVE-2023-35373: Mono Authenticode Validation Spoofing - CVSS 5.3",
+    "category": "Action Required",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "Important · CVSS 5.3 - Spoofing vulnerability in Mono's Authenticode validation. Relevant if you run Mono-based workloads in your environment. Apply available patches and verify code-signing validation integrity in any M"
+  },
+  {
+    "title": "CVE-2022-35737: SQLite Array-Bounds Overflow - CVSS 7.5",
+    "category": "Action Required",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "Severity: not yet rated by MSRC - SQLite array-bounds overflow affecting bundled SQLite versions across various Microsoft products. CVSS 7.5 reflects upstream NVD scoring. Identify any Microsoft products in your environm"
+  },
+  {
+    "title": "Chromium CVE-2026-87564: Type Confusion in V8 - CVSS 4.3",
+    "category": "Action Required",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "Severity: not yet rated by MSRC - Type confusion vulnerability in the V8 JavaScript engine affecting Chromium-based Microsoft browsers (Edge). Ensure Edge is on the latest stable channel update across your managed endpoi"
+  },
+  {
+    "title": "Teams Sensitivity Label Inheritance: Enable Before January 2027",
+    "category": "Action Required",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "GA January CY2027. Admins must explicitly enable label inheritance in sensitivity label policy for the feature to take effect. Configure your policy now so that meeting recordings and Loop notes inherit meeting labels fr"
+  },
+  {
+    "title": "Copilot Dashboard: Legacy Prompt Categories Replaced in December 2026",
+    "category": "Action Required",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "GA December CY2026. The four legacy categories (\"Ask and find,\" \"Catch up,\" \"Draft and brainstorm,\" \"Other\") are being replaced this month. Update any internal Copilot adoption reports or dashboards that reference the ol"
+  },
+  {
+    "title": "Copilot Credit Spending Policies: Set Hard Limits Before Q1 Usage Scales",
+    "category": "Action Required",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "No hard deadline, but spending policies are hard stops: users and agents are blocked when limits are hit. Define and deploy policies in the M365 Admin Center and configure delegated budget-owner access in Agent 365 Busin"
+  },
+  {
+    "title": "Global Secure Access sign-in frequency guidance updated",
+    "category": "Documentation Updates",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "The docs now reflect revised sign-in frequency behavior specific to Global Secure Access traffic profiles, which differs from standard Conditional Access session controls; review if you have CA policies targeting GSA-for"
+  },
+  {
+    "title": "Shared device key mitigation foregrounded with AD-bound Mac scope clarification",
+    "category": "Documentation Updates",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "The shared device key mitigation is now the lead recommendation in the guidance, and a separate commit clarifies that the mitigation scope and steps differ for Active Directory-bound Macs; check this if you manage Entra-"
+  },
+  {
+    "title": "Identity verification for Teams meetings now documented",
+    "category": "Documentation Updates",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "New documentation covers how Entra identity verification integrates with Teams meeting admission, including prerequisites and admin configuration steps; relevant if you are evaluating verified attendee controls for sensi"
+  },
+  {
+    "title": "Global Secure Access tutorial role requirement changed from Global Admin to Application Admin",
+    "category": "Documentation Updates",
+    "date": "2026-12-01",
+    "url": "/posts/2026-12-01/",
+    "snippet": "The setup tutorial previously specified Global Administrator as the required role; it now correctly requires Application Administrator, which affects least-privilege role assignments for GSA deployment tasks."
+  },
+  {
     "title": "Local AI agent governance controls GA in Intune:",
     "category": "Top 5",
     "date": "2026-11-24",
