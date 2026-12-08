@@ -1,5 +1,504 @@
 [
   {
+    "title": "Exchange Server OWA CVE-2026-145693 requires immediate mitigation:",
+    "category": "Top 5",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "A specially crafted email can exploit Exchange Outlook Web Access with minimal user interaction; EEMS mitigation is now auto-propagating if your servers use that service, and the EOMT script has been updated for manual r"
+  },
+  {
+    "title": "December 2026 Entra ID feature wave: PIM for app roles, CA policy plans, guest lifecycle automation, and drift detection all GA or enter preview simultaneously:",
+    "category": "Top 5",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "This is one of the densest single-month Entra drops in recent memory, covering privileged access, identity governance, and Conditional Access at the same time. Block time this sprint to review what's available and decide"
+  },
+  {
+    "title": "CVE-2023-44487 HTTP/2 Rapid Reset Attack acknowledged as actively exploited:",
+    "category": "Top 5",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "This is the well-known HTTP/2 Rapid Reset DDoS vulnerability, now formally acknowledged by MSRC with confirmed exploitation in the wild. If any Microsoft workloads or services in your environment depend on HTTP/2 endpoin"
+  },
+  {
+    "title": "Defender for Endpoint extends to Linux desktops with tamper protection in audit mode:",
+    "category": "Top 5",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "MDE now covers Linux desktop distributions under the same supported list as Linux servers, and tamper protection in audit mode rolls out by default starting early December. If you have Linux desktops in scope for endpoin"
+  },
+  {
+    "title": "Purview DLP for Microsoft Foundry agents enters the roadmap for March 2027 preview:",
+    "category": "Top 5",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Admins will be able to scope DLP policies to specific Foundry-built agents, blocking sensitive data in prompts, responses, and tool calls, with alerts flowing to Defender. Start cataloging which agents your organization "
+  },
+  {
+    "title": "What's new in Microsoft Entra: December 2026",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - The December Entra blog consolidates the full wave of new features shipping this month, covering agent identity, privileged access, governance, and Conditional Access. Read this alongside the individual feature en"
+  },
+  {
+    "title": "Microsoft Entra Account Recovery With Government ID",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Users who lose their phone can now recover their Entra account by scanning a government-issued ID through verification partner IDEMIA, with a face comparison step to confirm identity. This closes a common help-des"
+  },
+  {
+    "title": "Audit High Assurance Sign-Ins in Microsoft Entra",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Every High Assurance sign-in is now fully auditable in the Entra admin center, surfacing the verification provider, verification method, and chain-of-trust details per session. For regulated workloads where token "
+  },
+  {
+    "title": "Microsoft Entra Step-Up Verification With Face Check",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Conditional Access can now gate access to specific applications behind a Verified ID and liveness-checked Face Check, blocking spoofed video feeds at the step-up prompt. This is worth evaluating for any applicatio"
+  },
+  {
+    "title": "Entra Self-Service Account Recovery With Passkey",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - After a Face Check identity confirmation, users can register a new passkey and immediately sign in without a password, without opening a support ticket. This completes the high-assurance account lifecycle loop and"
+  },
+  {
+    "title": "Microsoft Teams High Assurance Meeting Verification",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA]  - Meeting organizers can require attendees to verify with Verified ID and Face Check plus a QR code scan before joining, providing a technical control against deepfake impersonation on sensitive calls. Set this for",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Public Preview - Hard deletion protection",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - Critical Entra objects including Agent IDs are now protected from permanent deletion, giving admins a window to investigate and restore before the delete is irreversible. Enable this especially for any tenant"
+  },
+  {
+    "title": "Public Preview - Role-enabled group synchronization",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - Cross-tenant synchronization now supports role-assignable security groups, letting admins keep privileged group membership aligned across tenants without recreating those groups manually in each one. Role ass"
+  },
+  {
+    "title": "General Availability - Guest lifecycle policies in Lifecycle Workflows",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Tenant-wide policies now automatically check guest attestation, inactivity, access status, and sponsor status, then disable or remove accounts that fall out of compliance and notify sponsors. If you're managing gu"
+  },
+  {
+    "title": "General Availability - Guest sponsorship in My Account",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Sponsors can now view and manage the guests they own directly from My Account, bringing them into the ongoing governance loop without admin intervention. Pair this with guest lifecycle policies to give sponsors th"
+  },
+  {
+    "title": "Public Preview - User-centric access reviews for access packages",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - Access package assignments can now be included in a single user-centric access review alongside group and application access, with denied decisions automatically removing the assignment. This reduces review f"
+  },
+  {
+    "title": "General Availability - Prevent unauthorized changes to Active Directory users and groups",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - AD group enforcement locks designated Active Directory groups so membership can only change through Entra Cloud Sync provisioning, blocking unauthorized direct modifications. Any org relying on hybrid group manage"
+  },
+  {
+    "title": "General Availability - Detect drift in access package entitlements",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Daily-refreshing drift reports surface where real-world access diverges from what your access packages intend, covering both over-granted permissions and missing assignments. Requires Entra ID Governance or Entra "
+  },
+  {
+    "title": "Public Preview - PIM-only mode for Azure RBAC",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - Enforces that all Azure role assignments must flow through PIM, eliminating standing access granted outside the PIM workflow. This is a significant control for any org trying to achieve least-privilege on Azu"
+  },
+  {
+    "title": "Public Preview - Activate eligible roles and connect to Azure resources from My Access",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - Users can now see all their active and eligible Azure RBAC role assignments across VMs, Cosmos DB, AKS, and other resources in one place in My Access, and launch Azure Cloud Shell directly from that view. Thi"
+  },
+  {
+    "title": "Public Preview - PIM for app roles",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - PIM governance, including just-in-time activation, approval workflows, and audit logs, now extends to app roles defined in app registrations, not just directory and Azure roles. If you have applications with "
+  },
+  {
+    "title": "General Availability - PIM custom extensions",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Organizations can now call their own REST API during PIM role activation to enforce ticket validation, HR rules, or compliance checks, with pre-approval extensions capable of auto-approving or denying before an ap"
+  },
+  {
+    "title": "Public Preview - Conditional Access policy plans",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - Policy plans let you define shared assignments, resources, and conditions once at the plan level, then add individual access rules per identity type, including templates for AI agents. For orgs managing Condi"
+  },
+  {
+    "title": "Public Preview - Tenant governance relationship enhancements",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - Administrators can now configure relationship expiration and renewal, establish multi-tier governance relationships, and switch between governed tenants through delegated access from a single interface. MSPs "
+  },
+  {
+    "title": "Public Preview - Cross-tenant drift reporting",
+    "category": "Identity & Access",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - Admins get a consolidated view of configuration drift across all governed tenants, surfacing deviations from baseline without having to check each tenant individually. This pairs directly with the tenant gove"
+  },
+  {
+    "title": "What's new in Windows 365: November 2026 recap",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - November's Windows 365 update covers streaming improvements, security advances, AI-powered management capabilities, and Windows 365 for Agents, all carrying post-Ignite momentum. Review the Windows 365 for Agents "
+  },
+  {
+    "title": "Windows news you can use: November 2026",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - The November Windows roundup consolidates Ignite announcements across security, management, and Windows Server, plus practical guidance on Windows 11 features and update management changes. The Windows Office"
+  },
+  {
+    "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - CVE-2026-145693 affects Exchange OWA and can be triggered by a specially crafted email with limited user interaction; EEMS is auto-applying the mitigation via updated XML definitions, and the EOMT script is fully "
+  },
+  {
+    "title": "What's new in Microsoft Security: December 2026",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - The December Security In the Loop post summarizes practical implications of this month's security, endpoint, and identity announcements in one place. Useful as a briefing document for stakeholders who need the mon"
+  },
+  {
+    "title": "What's New in Copilot in SharePoint: December 2026",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Broad]  - Live dashboards can now be saved as views in lists and libraries, Copilot-generated reports support charts and 3D graphics, and interactive forms turn SharePoint into a guided interface for AI-driven business ",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "What's New in Microsoft Teams: October-December 2026",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - The quarterly Teams roundup covers Copilot on mobile search, AI meeting recaps without saved transcripts, consecutive interpretation for bilingual meetings, agents as digital teammates in chats and channels, Facil"
+  },
+  {
+    "title": "Microsoft Teams: Spot network issues before your Teams event with expanded support for 1080p resolution",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Admins can now choose between 720p and 1080p (4 Mbps) when scheduling silent pre-event network tests in the Teams admin center, making bandwidth assessment more accurate for high-resolution events. Expected GA Jan"
+  },
+  {
+    "title": "Planner: Measurable goals in Microsoft Planner",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Planner goals now support initial, target, current, and aspirational values with progress notes, and those values are visible in the Goals grid and exportable to Excel. Rolling out December 2026; useful for teams "
+  },
+  {
+    "title": "SharePoint: SharePoint setting modernization",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Classic SharePoint site settings pages are being updated to the modern visual style with a two-level menu replacing the flat link list; underlying settings and data are unchanged. Expected March 2027; update any i"
+  },
+  {
+    "title": "Dynamics 365 Contact Center: Contact Center Workspace Embedded experience",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - The new Contact Center Workspace embeds directly into CRM environments including Salesforce, consolidating incoming requests, active sessions, customer context, and transfers in a single interface designed to redu"
+  },
+  {
+    "title": "Microsoft Copilot (Microsoft 365): Add Microsoft 365 Copilot to Teams workflows",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA]  - Prebuilt templates and custom workflows in Teams can now incorporate Copilot for summarization, content generation, and data transformation, with optional human review steps built into the flow. Expected February",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Microsoft Teams: Generate workflow field values with AI",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA]  - When building Teams workflows, makers can describe a field value in natural language and AI generates it at runtime using context from earlier workflow steps, removing the need to manually wire dynamic content. E",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Microsoft Teams: Explicit Consent now covers Copilot for phone participants (PSTN)",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA]  - Phone participants dialing into Teams meetings can now give or decline consent for Copilot, recording, and transcription through a single DTMF prompt, with one decision covering all three. Review your Explicit Co",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Microsoft Teams: Real-time queue metrics in the Queues app on Mobile",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Call queue supervisors and representatives can now view live queue metrics in the mobile Queues app, enabling operational decisions without needing desktop access. Rolling out December 2026; no admin configuration"
+  },
+  {
+    "title": "Task agents GA for Copilot harness in Copilot Studio",
+    "category": "AI & Copilot",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Makers can now delegate focused research, analysis, or review tasks to task agents within Copilot-harness-powered agents without creating a separate connected agent for each assignment. This simplifies agent archi"
+  },
+  {
+    "title": "(Preview) Agent success criteria for inline agents in workflows",
+    "category": "AI & Copilot",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - Makers can define success criteria for inline agents, review individual run results, and track pass rates over time directly in Copilot Studio. This is the observability control your governance team will need"
+  },
+  {
+    "title": "Sharing controls for agents with embedded maker credentials",
+    "category": "AI & Copilot",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA]  - Admins can now configure per-environment controls that warn makers or block sharing and publishing paths when an agent embeds maker credentials, reducing the risk of credential exposure through shared agents. The",
+    "emphasis": [
+      "Data"
+    ]
+  },
+  {
+    "title": "Voice agents connect to Teams Phone Agent: GA with Japan region support",
+    "category": "AI & Copilot",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Voice agents on the Customer Conversation or standard harness can now hand off specialized call workflows seamlessly to Teams Phone Agent, with Japan now a supported region for the standard harness. If you're buil"
+  },
+  {
+    "title": "Agent memory GA for Microsoft Copilot harness",
+    "category": "AI & Copilot",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview] - Agents powered by the Microsoft Copilot harness can now carry user preferences, corrections, and context across conversations so users don't repeat themselves; GA is rolling out with some regions still in pre"
+  },
+  {
+    "title": "Natural language app creation GA in Copilot Studio",
+    "category": "AI & Copilot",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Makers can now describe a business need in natural language, refine the resulting app through conversation, then publish and share it, with data and sharing policies inherited from the environment admin's configur"
+  },
+  {
+    "title": "Microsoft Contact Center Intelligence: conversational agent builder GA",
+    "category": "AI & Copilot",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - A purpose-built end-to-end experience for creating, testing, evaluating, deploying, and monitoring omnichannel conversational agents across voice and chat is now GA, accessible from both Contact Center Intelligenc"
+  },
+  {
+    "title": "Managing Classification Exceptions in Exchange DLP",
+    "category": "Security & Compliance",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - When Exchange DLP can't scan an email or attachment, it cannot determine whether the content is sensitive; this post documents how to configure policy behavior for those unscanned classification exceptions so cont"
+  },
+  {
+    "title": "Microsoft Defender for Endpoint: GA support for Linux desktops",
+    "category": "Security & Compliance",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA]  - MDE now covers Linux desktop distributions under the same supported list used for Linux servers, with consistent deployment methods and security capabilities across both. Requires agent version 101.26102.0001 or ",
+    "emphasis": [
+      "Endpoints"
+    ]
+  },
+  {
+    "title": "Tamper protection in audit mode for Linux: GA rollout starting December 2026",
+    "category": "Security & Compliance",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA]  - Detects and surfaces unauthorized modifications to Defender configurations, files, directories, processes, and services on Linux, including by root users, without blocking activity; alerts appear in the device ti",
+    "emphasis": [
+      "Endpoints"
+    ]
+  },
+  {
+    "title": "Unpacking the SoftwareOK attack chain: Python RAT and native backdoor",
+    "category": "Security & Compliance",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Tampered Q-Dir and DesktopOK installers were used to deploy Python-based backdoors enabling persistent remote access to Windows devices. If your organization allows users to download freeware utilities from the in"
+  },
+  {
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "category": "Security & Compliance",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA]  - Microsoft documents how AI-assisted attack frameworks accelerated Linux server intrusions, with detailed detection, containment, and mitigation guidance. Cross-reference your Linux server detection coverage again",
+    "emphasis": [
+      "Endpoints"
+    ]
+  },
+  {
+    "title": "Sign up to join Security Circles",
+    "category": "Security & Compliance",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Microsoft's new mentoring program pairs security practitioners working toward a specific career or technical goal with a mentor and a small peer group for structured problem-solving sessions. Worth sharing with yo"
+  },
+  {
+    "title": "Microsoft Purview: DLP vs. Insider Risk Management",
+    "category": "Security & Compliance",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - A clear breakdown of when to use DLP (protecting sensitive data at the content level) versus IRM (detecting and managing risky user behavior patterns) and how the two complement each other in a layered strategy. U"
+  },
+  {
+    "title": "Microsoft named a Leader in inaugural Gartner Magic Quadrant for Integrated SOC Systems",
+    "category": "Security & Compliance",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[GA] - Microsoft received Leader placement in the first-ever Gartner MQ covering integrated SOC platforms, which validates the Defender XDR plus Sentinel positioning for organizations benchmarking vendor decisions. Usefu"
+  },
+  {
+    "title": "Microsoft Purview: DLP for Microsoft Foundry agents (roadmap)",
+    "category": "Security & Compliance",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "[Preview]  - Admins will be able to scope Purview DLP policies to specific agents built in Microsoft Foundry, covering prompts, responses, and tool calls, with alerts in DLP Activity Explorer and Defender. Preview target",
+    "emphasis": [
+      "Data"
+    ]
+  },
+  {
+    "title": "Exchange Server CVE-2026-145693 (OWA vulnerability)",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Severity: not yet rated by MSRC. A specially crafted email can exploit Exchange OWA with limited user interaction; EEMS is auto-applying the mitigation via updated XML definitions as of December 7, and EOMT has been upda"
+  },
+  {
+    "title": "CVE-2023-44487: HTTP/2 Rapid Reset Attack",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Important · CVSS 7.5 · Exploited: Yes. This DDoS-class vulnerability in HTTP/2 has confirmed exploitation in the wild and is now formally acknowledged by MSRC. Verify mitigations are in place for any HTTP/2 endpoints in "
+  },
+  {
+    "title": "CVE-2021-24112: .NET Core Remote Code Execution Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Critical · CVSS 8.1. A remote code execution vulnerability in .NET Core; no confirmed exploitation reported. Identify .NET Core deployments in your environment and apply available patches."
+  },
+  {
+    "title": "CVE-2024-21626: Container breakout through process.cwd trickery and leaked fds",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Critical · CVSS 8.6. A container escape vulnerability with no confirmed exploitation reported; affects container runtimes using runc. If you operate containerized workloads in your M365 or Azure infrastructure, confirm y"
+  },
+  {
+    "title": "CVE-2024-39684: TenCent RapidJSON Elevation of Privilege Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Moderate · CVSS 7.8. An elevation of privilege vulnerability in TenCent RapidJSON; no confirmed exploitation. Review dependencies on RapidJSON in any internal tooling or services built on affected components."
+  },
+  {
+    "title": "CVE-2024-38517: TenCent RapidJSON Elevation of Privilege Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Moderate · CVSS 7.8. A second RapidJSON elevation of privilege; no confirmed exploitation. Address alongside CVE-2024-39684 if RapidJSON is a dependency in your environment."
+  },
+  {
+    "title": "CVE-2023-50387: DNSSEC verification complexity CPU exhaustion",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Important · CVSS 7.5. Exploitation of DNSSEC verification complexity can exhaust CPU resources and stall DNS resolvers; no confirmed exploitation reported. If you operate DNS resolvers that perform DNSSEC validation, con"
+  },
+  {
+    "title": "CVE-2023-0464: OpenSSL Excessive Resource Usage Verifying X.509 Policy Constraints",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 7.5. An OpenSSL vulnerability that can cause excessive resource consumption during X.509 policy constraint verification; no confirmed exploitation. Audit OpenSSL versions in use acr"
+  },
+  {
+    "title": "Chromium CVE-2026-87587: Use after free in V8",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.8. A use-after-free in the V8 JavaScript engine; no confirmed exploitation reported. Ensure Microsoft Edge is on the latest stable release to pick up the Chromium patch."
+  },
+  {
+    "title": "Chromium CVE-2023-1531: Use after free in ANGLE",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Severity: not yet rated by MSRC (None) · CVSS 8.8. A use-after-free in the ANGLE graphics layer; no confirmed exploitation. Keep Edge updated; this is patched in current Chromium builds."
+  },
+  {
+    "title": "Chromium CVE-2025-6558: Incorrect validation of untrusted input in ANGLE and GPU",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.8. An input validation flaw in ANGLE and GPU processing; no confirmed exploitation. Covered by current Edge updates; confirm your Edge fleet is not on a pinned older version."
+  },
+  {
+    "title": "CVE-2024-21907: Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+    "category": "Action Required",
+    "date": "2026-12-08",
+    "url": "/posts/2026-12-08/",
+    "snippet": "Severity: not yet rated by MSRC. An improper exception handling vulnerability in Newtonsoft.Json; no score or exploitation status available yet. Identify internal applications or services that consume Newtonsoft.Json and"
+  },
+  {
     "title": "ARTEX agentic AI framework actively weaponized by nation-state actors:",
     "category": "Top 5",
     "date": "2026-12-01",
