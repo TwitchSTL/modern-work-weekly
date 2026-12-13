@@ -1,8 +1,8 @@
 {
   "updated": "2026-12-13",
   "status_url": "https://status.cloud.microsoft",
-  "total_count": 92,
-  "total_new_count": 0,
+  "total_count": 93,
+  "total_new_count": 1,
   "sources": [
     {
       "name": "Intune Known Issues",
@@ -609,6 +609,20 @@
           "body": "",
           "url": "https://learn.microsoft.com/en-us/windows/release-health/",
           "is_new": false
+        }
+      ]
+    },
+    {
+      "name": "Azure Status",
+      "url": "https://azure.status.microsoft/en-us/status/",
+      "count": 1,
+      "new_count": 1,
+      "items": [
+        {
+          "title": "Azure Storage experiencing issues across multiple regions",
+          "body": "What happened? Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other A",
+          "url": "https://azure.status.microsoft/en-us/status/",
+          "is_new": true
         }
       ]
     }
