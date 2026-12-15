@@ -1,5 +1,520 @@
 [
   {
+    "title": "CVE-2026-145693 Exchange SE Spoofing - Actively Exploited:",
+    "category": "Top 5",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "CVE-2026-145693 (Critical, CVSS 9.3) is confirmed exploited in the wild and covers Exchange Server Subscription Edition. Apply the December 2026 Security Update immediately; CU1 is a prerequisite for the latest SU so pla"
+  },
+  {
+    "title": "CVE-2026-105519 IIS Remote Code Execution - Actively Exploited:",
+    "category": "Top 5",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "CVE-2026-105519 (Critical, CVSS 8.1) is under active exploitation targeting Internet Information Services. Microsoft has published a companion blog covering the full attack chain alongside CVE-2026-142748 (ASP.NET). If I"
+  },
+  {
+    "title": "Microsoft Execution Containers + Agent 365 + Entra Agent IDs - Full Local AI Agent Governance Stack GA:",
+    "category": "Top 5",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "The complete Microsoft local AI agent security stack has landed in GA this week: Execution Containers isolate agent file and network access on Windows 11, Agent 365 gives you a Defender-powered inventory of every local a"
+  },
+  {
+    "title": "Microsoft Entra Resource Policy GA - Block Risky Graph Changes Before They Apply:",
+    "category": "Top 5",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "Entra resource policy lets you define enforceable rules evaluated against Microsoft Graph requests in real time, blocking noncompliant changes before they land rather than alerting after the fact. Priority use cases incl"
+  },
+  {
+    "title": "CVE-2026-139933 Microsoft Teams SDK Spoofing - Critical, Unauthenticated Network Vector:",
+    "category": "Top 5",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "CVE-2026-139933 (Critical, CVSS 9.1) affects the Teams SDK; an unauthenticated attacker can perform spoofing over a network due to improper cryptographic signature verification. Review the MSRC advisory for affected SDK "
+  },
+  {
+    "title": "Don't Let Local AI Agents Be a Blind Spot",
+    "category": "Identity & Access",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - Giving each local agent its own Entra identity separates agent sign-ins, tool calls, and data access from the signed-in user's activity, closing an attribution gap that shows up in every SOC investigation involvi",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "High-Risk AI Agent Blocked by Conditional Access",
+    "category": "Identity & Access",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - This demo shows Conditional Access enforcing agent risk scores in practice: once an agent is marked high risk (triggered here by a Social Security number lookup attempt), subsequent API calls to external data sou",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Help prevent risky changes before they happen with Microsoft Entra resource policy",
+    "category": "Identity & Access",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - Entra resource policy evaluates rules against matching Microsoft Graph requests and can block noncompliant writes before the change is applied, covering administrators, automation systems, and AI agents. Practica",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Find and Secure Local Agents with Microsoft Agent 365",
+    "category": "Identity & Access",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - This is the full 10-minute reference video tying together the complete local agent security stack: Agent 365 inventory in Defender, Execution Containers on Windows 11, Intune Agent Containment policies, per-agent",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Dynamics 365 Finance: Ledger posting rules",
+    "category": "Identity & Access",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[Preview] - Ledger posting rules centralize account configuration for supported document types in rule sets tied to a chart of accounts, with scheduled effective dates via ledger assignments. Currently covers customer in"
+  },
+  {
+    "title": "Enhanced data sanitization in Windows",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Cloud rebuild for Windows 11 is now generally available, giving you a secure data sanitization path that leaves the device with a freshly reinstalled OS ready for reuse. This matters for retirement, reassignment, "
+  },
+  {
+    "title": "Agent 365 Inventory of Local AI Agents",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - Agent 365 surfaces a full inventory of local AI agents running on managed endpoints via Microsoft Defender, showing instances per agent, risk levels, active users, session counts, and cost value metrics. If you d",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "VBScript deprecation: Frequently asked questions",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Phase 2 of VBScript deprecation is approaching in 2027, and this FAQ clarifies scope, affected OS versions, and app/service dependency cases. If your environment still runs login scripts, Group Policy scripts, or "
+  },
+  {
+    "title": "Microsoft Execution Containers in Windows 11",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - Execution Containers isolate local agent operations from the broader Windows environment; the demo shows an agent being blocked from writing to a OneDrive-synced folder outside its approved scope. Intune policies",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Introducing the new DDM available app experience in Microsoft Intune",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Declarative Device Management (DDM) apps can now be assigned as available (not just required) on enrolled iOS/iPadOS devices, covering both volume-purchase program and non-VPP apps. This extends the DDM app lifecy"
+  },
+  {
+    "title": "Introducing desktop onboarding for Windows Autopilot device preparation",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Desktop onboarding surfaces a Company Portal experience after first sign-in on Autopilot Device Preparation-enrolled devices, showing users the status of required app installations and device compliance without ho"
+  },
+  {
+    "title": "Configure Windows quality update experience during OOBE",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - The November 2026 non-security update adds the ConfigureOOBEUpdatesSkipTimer policy, letting you control when users can choose to skip Windows quality updates during OOBE. Available on Windows 11 since January 202"
+  },
+  {
+    "title": "Announcing general availability of customized Message Trace retention in Exchange Online",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - GA lands December 30, 2026; this feature lets organizations with specific regulatory obligations shorten Message Trace retention below the 90-day default. Microsoft is explicit: most organizations should stay on 9"
+  },
+  {
+    "title": "Released: December 2026 Exchange Server Security Updates",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - December SUs are available for Exchange SE RTM and Exchange SE CU1; Exchange Online customers are already protected and need no action. If you run on-premises Exchange SE, apply the SU immediately after CU1 - the "
+  },
+  {
+    "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - CU1 for Exchange SE is now available, incorporating all security updates through October 2026 plus new features and customer-reported fixes. Installing CU1 alone is not sufficient to be fully patched; you must fol"
+  },
+  {
+    "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - An attacker controlling a Microsoft 365 tenant can craft mail that passes SPF and DMARC at the recipient organization if that organization uses certain inbound connector configurations, making spoofed mail appear",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[Preview] - Preview expected January 2027, GA February 2027. Presenters can pause a screen share, update content privately, then resume without stopping and restarting the share; attendees see the last shared frame while"
+  },
+  {
+    "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - AI in SharePoint enables natural-language-driven creation and configuration of sites, pages, lists, and libraries in a multi-turn conversational experience, targeting GA in February 2027. This changes how end use",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Microsoft Teams: Detect third-party applications capturing Teams meeting audio",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - Admins can enable detection of third-party apps capturing meeting audio on participant devices, targeting GA March 2027. This gives meeting organizers and compliance teams visibility into potential unauthorized r",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - Users in tenants with Copilot Credits enabled can select which AI model Copilot uses in SharePoint and OneDrive and tune reasoning effort from Light to Max, with non-default model choices consuming Credits. Auto ",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Dynamics 365 Finance: Multi-ledgers",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[Preview] - Multi-ledgers will allow organizations to maintain up to two parallel ledgers alongside a primary ledger, each with its own currency, fiscal calendar, chart of accounts, and accounting convention. Preview is "
+  },
+  {
+    "title": "Dynamics 365 Supply Chain Management: Prospect to Cash with Dual-write Async",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Dual-write async for prospect-to-cash syncs quotations, orders, and invoices between Dynamics 365 Sales and Supply Chain Management in the background, eliminating cross-app wait times and reducing cascading failur"
+  },
+  {
+    "title": "Microsoft Teams: Refresh your deck without resharing",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - A Refresh button in PowerPoint Live lets presenters pull in slide updates made by collaborators mid-presentation without stopping and restarting the share, targeting GA January 2027. No admin action required; this"
+  },
+  {
+    "title": "Outlook: Mark as read improvements",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - New Outlook for Windows will update mark-as-read behavior so items are marked as read consistently when using the Unread filter and when opened in a popout window, regardless of the reading pane setting. GA is tar"
+  },
+  {
+    "title": "Sandbox GitHub Copilot to Approved Folders",
+    "category": "AI & Copilot",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - This short demo shows GitHub Copilot running locally inside a Microsoft Execution Containers sandbox: it can access an approved AgentWorkspace folder but is blocked by policy from reaching the user's Pictures fol",
+    "emphasis": [
+      "Endpoints"
+    ]
+  },
+  {
+    "title": "Microsoft Execution Containers | Security and Controls",
+    "category": "AI & Copilot",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - The full reference video for Microsoft Execution Containers covers running GitHub Copilot, OpenClaw, and OpenAI Codex inside defined boundaries, Intune-managed policy distribution, Entra Agent IDs, Defender/Agent",
+    "emphasis": [
+      "Endpoints"
+    ]
+  },
+  {
+    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "category": "AI & Copilot",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - ARTEX is an open-source agentic offensive framework being used by both nation-state actors and cybercriminals to plan and execute attacks with minimal human intervention. Microsoft's post outlines detection and r",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "AI Agent Risk: Runtime, Exposure, Blast Radius",
+    "category": "AI & Copilot",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - The Microsoft Security stack scores each local agent continuously across three dimensions: runtime risk (signs of compromise), exposure (misconfigurations, excessive permissions, weak guardrails), and blast radius"
+  },
+  {
+    "title": "AI Agent Prompt Injection, Caught Live",
+    "category": "AI & Copilot",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - This demo shows prompt injection detection in action: a low-risk Claude Desktop agent is allowed to create an Entra security group, but adding a malicious instruction to the next prompt triggers a block and eleva",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Dynamics 365 Supply Chain Management: Advanced Backorder Management",
+    "category": "AI & Copilot",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Advanced Backorder Management introduces configurable backorder policies for unfulfilled sales orders, including time-fenced auto-cancellation, delivery date management as supply changes, and customer notification"
+  },
+  {
+    "title": "Power Apps: Use the modern Attachments control in production canvas apps",
+    "category": "AI & Copilot",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - The modern Fluent-based Attachments control for canvas apps reaches GA in December 2026, supporting add, download, and remove operations in both form and standalone configurations, saving via SubmitForm or Power F"
+  },
+  {
+    "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
+    "category": "AI & Copilot",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[Preview] - Sales Agent in Microsoft 365 Copilot will let sellers create, update, and delete Dynamics 365 Sales CRM records via natural language mid-conversation, targeting public preview mid-December 2026. Record mutati"
+  },
+  {
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+    "category": "Security & Compliance",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - Microsoft Threat Intelligence has documented a credential stealer delivered through a trusted diagnostic software updater, with AI-agent operational patterns visible throughout the attack chain. This is a supply ",
+    "emphasis": [
+      "DevSecOps"
+    ]
+  },
+  {
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "category": "Security & Compliance",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) alongside CVE-2026-105519 (IIS). The companion blog post covers attack mechanics, patch steps, investigation queries, and De"
+  },
+  {
+    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard's .NET arsenal",
+    "category": "Security & Compliance",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - Microsoft has published a detailed reverse engineering breakdown of two custom .NET-based espionage frameworks used by Russian state actor Secret Blizzard, covering modular architecture, layered C2 communications",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+    "category": "Security & Compliance",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - Microsoft's five-step Perception operationalization guide covers SOC readiness, proactive protection expansion, first-week validation, and impact measurement. If your team has deployed or is evaluating Microsoft ",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Microsoft Sentinel connector builder agent in VS Code is now generally available",
+    "category": "Security & Compliance",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - The Sentinel connector builder agent in VS Code is now GA, enabling AI-assisted authoring of Codeless Connector Framework connectors directly from REST API documentation. If your team is onboarding new data sourc",
+    "emphasis": [
+      "DevSecOps"
+    ]
+  },
+  {
+    "title": "Least-privilege device visibility in Microsoft Purview",
+    "category": "Security & Compliance",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[Preview]  - A new read-only device visibility role in Purview is in preview, extending the existing View-Only Device Management role to cover device information without granting compliance administration rights. This cl",
+    "emphasis": [
+      "Endpoints"
+    ]
+  },
+  {
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "category": "Security & Compliance",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA]  - Microsoft Threat Intelligence has detailed a ClickFix campaign that installs a malicious browser extension and abuses a legitimate AI coding agent to exfiltrate data from cryptocurrency users. The attack vector i",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Microsoft Purview: Improved Microsoft Purview built-in classifiers",
+    "category": "Security & Compliance",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Ongoing improvements to built-in sensitive data classifiers are planned, with a GA target of January 2027. These improvements increase precision and reliability of sensitive data identification across Purview poli"
+  },
+  {
+    "title": "Microsoft Purview: Permissions audit log improvements",
+    "category": "Security & Compliance",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Enhanced audit logs for Purview portal permission checks are targeted for GA October 2026 (may already be rolling out). Logs will show clearer role and scoped-role access decisions, making it easier to troubleshoo"
+  },
+  {
+    "title": "CVE-2026-145693 Microsoft Exchange Server Spoofing Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Critical · CVSS 9.3 · Actively Exploited. This is the highest-priority patch this week. Apply Exchange SE CU1 followed immediately by the December 2026 SU. The MSRC advisory includes an FAQ specific to CU1 install"
+  },
+  {
+    "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Critical · CVSS 8.1 · Actively Exploited. Internet-facing IIS servers must be patched immediately. See the companion blog post on ASP.NET and IIS exploitation for attack chain details, Defender detection rules, an"
+  },
+  {
+    "title": "CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Critical · CVSS 9.1. Improper cryptographic signature verification in the Teams SDK allows unauthenticated network-based spoofing. Review the MSRC advisory for affected SDK versions and update any Teams applicatio"
+  },
+  {
+    "title": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Critical · CVSS 7.8. CVSS score was corrected this week (informational change only, no new patch). Confirm this CVE is covered in your December Patch Tuesday deployment if you have Visio in your environment; no ad"
+  },
+  {
+    "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Severity: not yet rated by MSRC. An attacker in a Microsoft 365 tenant can spoof email from domains they don't own if the receiving organization uses certain inbound connector configurations, and the spoofed mail "
+  },
+  {
+    "title": "CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Important · CVSS 8.8. Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network. Update Windows Admin Center instances in your environment; this is a networ"
+  },
+  {
+    "title": "CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Important · CVSS 7.8. Out-of-bounds read in Windows DFS allows local privilege escalation. Apply the December Windows cumulative update on servers and workstations running DFS roles or clients."
+  },
+  {
+    "title": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Important · CVSS 7.0. Relative path traversal in Microsoft AutoUpdate for Mac allows local privilege escalation. Ensure Mac endpoints managed via Intune have received the latest MAU update; MAU typically self-upda"
+  },
+  {
+    "title": "CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Important · CVSS 7.4. Affected software list was updated this week with new package information. Review the revised advisory to confirm whether additional components in your environment are now in scope and ensure"
+  },
+  {
+    "title": "CVE-2026-125590 Azure CLI Remote Code Execution Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Important · CVSS 7.8. Security updates table was corrected (informational change only). Verify this CVE is covered in your Azure CLI update deployment; no new patch is required beyond what was previously released."
+  },
+  {
+    "title": "CVE-2026-126522 Azure CLI Remote Code Execution Vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Important · CVSS 7.8. Security updates table was corrected (informational change only). Same guidance as CVE-2026-125590: confirm existing Azure CLI patching covers this CVE; no additional action beyond previously"
+  },
+  {
+    "title": "CVE-2023-50387 DNSSEC verification complexity CPU exhaustion vulnerability",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - Important · CVSS 7.5. New information published this week for the MITRE DNSSEC KeyTrap vulnerability as it applies to Microsoft components. If your DNS infrastructure runs Windows Server DNS with DNSSEC validation"
+  },
+  {
+    "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - CU1 for Exchange SE is now available and must be installed before applying the December 2026 SU that addresses the actively exploited CVE-2026-145693. Plan a maintenance window that covers CU1 installation, verifi"
+  },
+  {
+    "title": "Customized Message Trace retention in Exchange Online - GA December 30, 2026",
+    "category": "Action Required",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "[GA] - If your organization has a documented compliance requirement to retain Message Trace data for fewer than 90 days, configure your tenant retention setting after the December 30 GA date. All other organizations shou"
+  },
+  {
+    "title": "Fallback reviewer selection for catalog access reviews now documented",
+    "category": "Documentation Updates",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "Added documentation covering how fallback reviewers are selected in Entra ID Governance catalog access reviews, clarifying behavior when primary reviewers are unavailable."
+  },
+  {
+    "title": "New provisioning tutorial for Awaio",
+    "category": "Documentation Updates",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "A new step-by-step provisioning tutorial for Awaio has been added to the Entra docs, expanding the catalog of HR-driven inbound provisioning integration guides."
+  },
+  {
+    "title": "CYOT (Bring Your Own Token) guidance added to Entra docs",
+    "category": "Documentation Updates",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "New CYOT documentation covers cost containment guidance for custom token configurations, including cost planning steps and bullet-formatted recommendations for controlling token-related spend."
+  },
+  {
+    "title": "Local agent prerequisite added to risky agents article",
+    "category": "Documentation Updates",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "A new prerequisite section has been added to the risky AI agents article in Entra docs, specifying what must be in place before local agent risk detection and policy enforcement can function."
+  },
+  {
+    "title": "New concept article: Discovered agents in Microsoft Entra",
+    "category": "Documentation Updates",
+    "date": "2026-12-15",
+    "url": "/posts/2026-12-15/",
+    "snippet": "A new concept article explains how Entra discovers local AI agents on managed endpoints, covering the discovery model, identity assignment, and how discovered agents appear in the portal and APIs."
+  },
+  {
     "title": "Exchange Server OWA CVE-2026-145693 requires immediate mitigation:",
     "category": "Top 5",
     "date": "2026-12-08",
