@@ -1,5 +1,543 @@
 [
   {
+    "title": "Intune Containment Policies for Local AI Agents:",
+    "category": "Top 5",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Intune can now enforce read-only or block policies on specific filesystem paths for local AI agents running inside Microsoft Execution Containers, giving admins granular control over what an agent can touch on a managed "
+  },
+  {
+    "title": "SMTP AUTH Basic Authentication Disabled by Default from Late January 2027:",
+    "category": "Top 5",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Enforcement starts rolling out toward the end of January 2027, and it will hit tenants gradually rather than all at once, so there's no safe assumption that your tenant gets extra time. Run the SMTP AUTH Clients Submissi"
+  },
+  {
+    "title": "Agentic Offensive Frameworks: ARTEX and CyberStrikeAI:",
+    "category": "Top 5",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Microsoft has published detailed analysis of two agentic offensive frameworks - ARTEX and CyberStrikeAI - that execute familiar intrusion techniques at machine speed and scale. The companion post on CyberStrikeAI is equa"
+  },
+  {
+    "title": "Entra PIM Expands to App Roles and AI Agents (Preview):",
+    "category": "Top 5",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "PIM now extends just-in-time access to application roles and Azure VM access, plus introduces the ability to scope time-bound privileges to AI agents. If your environment runs agents with standing high-privilege service "
+  },
+  {
+    "title": "AI Agents on Kubernetes: Container Escape Research:",
+    "category": "Top 5",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Research from Microsoft and Imperial College London demonstrates that containerization alone does not constrain AI agents operating as Kubernetes pods: agents can act beyond intended boundaries without technically \"escap"
+  },
+  {
+    "title": "Holiday How-To Part 1: Automate Least Privilege with Entra Suite",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Year-end role changes and rolling-off contractors are prime sources of lingering access; Microsoft's 2026 Secure Access report attributes 24% of access incidents to excessive permissions. This post walks through e"
+  },
+  {
+    "title": "Holiday How-To Part 2: Replace VPN with Zero Trust Access via Entra Suite",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - A VPN grants network-level access that a compromised device can abuse laterally; Entra Private Access scopes access to the app, not the network, and unifies identity and network controls in a single policy plane.",
+    "emphasis": [
+      "Network"
+    ]
+  },
+  {
+    "title": "Entra External ID: Advanced Branding for Hosted Authentication Flows (Preview)",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[Preview] - External ID now supports a modular Fluent-based design system plus custom HTML and JavaScript injection in hosted authentication flows, moving CIAM branding closer to what B2C customers previously needed cust"
+  },
+  {
+    "title": "Set Up Autopilot in Microsoft Copilot, No Code",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Autopilot agents in Microsoft Copilot now get their own distinct identity in the org chart and report to the creating user, which matters for audit trail purposes. This short demonstrates the provisioning flow; t",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "OpenClaw Local Agent Gets Its Own Entra Identity in Microsoft Teams",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Local agents running inside a Microsoft Execution Container register a dedicated Entra identity separate from the signed-in user, which means agent actions in Teams (and elsewhere) are attributable to the agent r",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Track Local Agent Actions Separately in Microsoft Defender",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Agent 365 extends observability so that an agent's filesystem writes, API calls, and pull requests appear in Defender under the agent's own Entra identity rather than merged with the user's activity. This directl",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Entra PIM: Just-in-Time Access for App Roles and AI Agents (Preview)",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[Preview]  - PIM now supports time-bound elevation for application roles, Azure VM access, and AI agent identities - extending the same JIT model IT teams use for admin roles into developer and agent workflows. Start rev",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Copilot in Edge: Personalize Responses with Edge Browsing Data",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Copilot can use a user's Edge browsing history to personalize responses, but it is off by default and requires an admin policy to be enabled before users can opt in. Decide whether this fits your organization's da"
+  },
+  {
+    "title": "Copilot in Edge: Per-Tab Separate Conversations (January CY2027)",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Copilot in Edge will maintain separate conversation contexts per browser tab, shipping in January 2027. Low admin impact, but useful context for help desk teams fielding user questions about Copilot behavior in Ed"
+  },
+  {
+    "title": "Microsoft Edge M365 Auth Popups in Work Profiles: Release Cancelled",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Microsoft has cancelled the planned release of the M365AuthPopupsInWorkEnabled policy that would have allowed M365 authentication pop-ups in work profiles by default. If you had this in your planning queue, remove"
+  },
+  {
+    "title": "Dynamics 365 Business Central: Finland Localization as Extension (Preview December CY2026)",
+    "category": "Identity & Access",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[Preview] - The Finland localization for Business Central is now available as a set of W1 base app extensions, moving away from the localized base app model. GA is targeted for March 2027; ISVs and Finnish-market deploym"
+  },
+  {
+    "title": "Per-App Camera, Microphone, and Location Controls Coming to Win32 Apps",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Windows is extending per-app privacy controls to classic Win32 desktop apps, replacing the single \"allow all desktop apps\" toggle with per-app consent matching the model already in place for packaged apps. The rol"
+  },
+  {
+    "title": "Project Hyenas: Microsoft's Fuzzing Research Finds Use-After-Free in Linux ksmbd",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Project Hyenas, Microsoft's automated vulnerability research tooling, identified a use-after-free in the Linux kernel's ksmbd SMB server. Relevant if you run Linux workloads that expose SMB services; check your k",
+    "emphasis": [
+      "Infrastructure"
+    ]
+  },
+  {
+    "title": "Windows 365 and Azure Virtual Desktop for Healthcare: Architecture Guidance",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Microsoft has published updated guidance on deploying Windows 365 and AVD for healthcare scenarios, covering EHR access patterns, shared workstations, remote staff, and contract worker access to sensitive data. A "
+  },
+  {
+    "title": "What's New in Microsoft Intune - December 2026",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - The December Intune release leads with maintenance window scheduling for device restarts, a practical win for environments like retail where timing a restart matters. The post also covers AI agent governance contr"
+  },
+  {
+    "title": "Essential Intune MVP Reading List for 2026",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - A curated list of community content covering this year's Intune advances, including E3/E5 capability expansion, AI governance, and patching improvements. Good use of holiday downtime for anyone who wants to close "
+  },
+  {
+    "title": "Intune Containment Policies for Local AI Agents",
+    "category": "Endpoint & Device Management",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Intune containment policies let admins grant or block a local AI agent's access to specific filesystem paths, controlling what the agent can read or write without restricting the signed-in user. This is distinct ",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "SMTP AUTH Basic Authentication Disabled by Default from Late January 2027",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[Broad] - Enforcement begins rolling out at the end of January 2027 as a gradual tenant-by-tenant change, so running the SMTP AUTH Clients Submission report in EAC now is the right first step. Accounts still using Basic "
+  },
+  {
+    "title": "Reset-ExchangeAspNetKeys Script for Exchange Server",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Microsoft has published a PowerShell script to rotate ASP.NET ViewState protection keys on Exchange Server, which administrators may need to run after addressing any vulnerability that exposed the server's registr"
+  },
+  {
+    "title": "MDASH: Cryptographic Detection for Source Code",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - MDASH adds static analysis detection for weak cryptography in source code, covering both current weaknesses and gaps in readiness for post-quantum cryptography migration. Relevant for teams managing custom code r",
+    "emphasis": [
+      "DevSecOps"
+    ]
+  },
+  {
+    "title": "How Autopilot Runs: Agent 365 Identity and Cloud Compute",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Every Autopilot agent in Microsoft Copilot runs with its own Agent 365 identity and dedicated cloud compute, meaning it can operate 24/7 independent of the user's session. Admins need to understand this runtime m",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Autopilot in Microsoft Teams: Decision Docs and Meeting Scheduling",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Autopilot agents can respond to @mentions in Teams threads, schedule meetings, and generate decision documents, operating directly in the collaboration surface. This short demonstrates the end-to-end flow; awaren",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Planner: Custom Views for Plans (January CY2027)",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Planner will support saving custom views with filters, sorting, and grouping intact, targeting January 2027. No admin action required; communicate to teams using Planner for triage or sprint workflows."
+  },
+  {
+    "title": "Copilot Cowork for GCC High (January CY2027)",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Copilot Cowork, which lets users delegate work grounded in their M365 data, is coming to GCC High tenants in January 2027. GCC High admins should review existing Copilot governance policies to confirm they extend "
+  },
+  {
+    "title": "SharePoint: Target News Notifications to a Specific Audience (January CY2027)",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - SharePoint news authors on organizational news and home sites will be able to send notifications to a targeted audience rather than all site followers, shipping in January 2027. No admin configuration required; th"
+  },
+  {
+    "title": "SharePoint: HTML Pages Now Available",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - SharePoint now supports creating and storing HTML pages in the pages library, either authored with Copilot in SharePoint or uploaded directly. This expands what communicators and developers can publish alongside s"
+  },
+  {
+    "title": "Teams: Tenant Policy Controls for Recording and Transcription",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Admins can now use meeting policies to restrict recording and transcription start to organizers and co-organizers, or extend it to presenters, and can lock these settings so organizers cannot override them. This i"
+  },
+  {
+    "title": "SharePoint Applied Science: AI Model Benchmarking Methodology",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - The OneDrive and SharePoint applied science team has launched a public research series covering the AI models and evaluation frameworks behind the product. The first post addresses benchmark methodology as models "
+  },
+  {
+    "title": "Dataverse Data Curation for Agent Activity: Keep, Retain, or Remove",
+    "category": "AI & Copilot",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - As agents write more activity data into Dataverse, storage management becomes an operational concern. This post outlines a three-action framework for data lifecycle decisions: active work, required retention histo"
+  },
+  {
+    "title": "Power Platform Git Integration for Power Pages: GA",
+    "category": "AI & Copilot",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Power Pages sites in development environments can now connect to Azure DevOps Git repositories, enabling commit, pull, and branch-based workflows for site changes. This brings Power Pages into the same source con",
+    "emphasis": [
+      "DevSecOps"
+    ]
+  },
+  {
+    "title": "Autopilot in Copilot: Expense Reports via Remote Computer",
+    "category": "AI & Copilot",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Autopilot agents can now operate a browser on a Remote Computer to interact with business web apps, demonstrated here filling out expense reports from inbox receipts. The human-in-the-loop confirmation step before"
+  },
+  {
+    "title": "Power Pages: Near Real-Time Server-Side Cache Invalidation",
+    "category": "AI & Copilot",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Power Pages now invalidates its server-side cache near-instantly when Dataverse data changes outside the website, eliminating the stale-data window that previously affected externally-facing portals. No admin conf"
+  },
+  {
+    "title": "Microsoft Defender Blocks Prompt Injection in Git Repos for AI Agents",
+    "category": "AI & Copilot",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Defender now detects and blocks prompt injection attempts hidden in linked Git repositories before they redirect an AI agent's behavior. The same demo also shows Purview data protection policies stopping a user f",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Power Apps Premium Auto-Claim for Copilot Managed Runtime Launches (GA)",
+    "category": "AI & Copilot",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - If your tenant has an auto-claim policy for Power Apps Premium active, it will now also trigger when users launch apps on Copilot Managed Runtime, unless those users are covered by a spending policy (in which case"
+  },
+  {
+    "title": "Copilot Connectors Usage Report in M365 Admin Center (Preview)",
+    "category": "AI & Copilot",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[Preview] - A new usage report for Copilot Connectors is coming to the M365 admin center, covering connector activity, response patterns over time, and per-user adoption data. This is the reporting layer needed to govern"
+  },
+  {
+    "title": "Copilot Chat: Access to Usage-Based Billing Models via Model Selector (Preview)",
+    "category": "AI & Copilot",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[Preview] - Users can now select UBB models from the model selector in Copilot Chat, with admins controlling available credits and users able to request more when exhausted. If you haven't reviewed your Copilot credit al"
+  },
+  {
+    "title": "Agentic Defenses Against ARTEX: Defender and Perception",
+    "category": "Security & Compliance",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Microsoft has published detailed guidance on how Defender and the Perception product counter ARTEX, an agentic offensive framework capable of autonomous web app penetration testing and lateral movement. Read this",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "AI Agents on Kubernetes: Container Boundaries Are Not Security Boundaries",
+    "category": "Security & Compliance",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Joint research from Microsoft and Imperial College London shows that AI agents running as Kubernetes pods can act outside their intended scope without a traditional container escape, because the agent's decision-",
+    "emphasis": [
+      "Infrastructure"
+    ]
+  },
+  {
+    "title": "CyberStrikeAI: What Agentic Offensive Frameworks Mean for Defenders",
+    "category": "Security & Compliance",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - CyberStrikeAI executes familiar attack chains at agentic speed, compressing the time between initial access and objective completion significantly. Microsoft's analysis includes observed TTPs and recommended Defe",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Accelerating Post-Quantum Cryptography Transition",
+    "category": "Security & Compliance",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - Microsoft has published its position and roadmap on the PQC transition, framing it as one of the most consequential security shifts the industry faces. If you don't have a cryptographic inventory and migration pla"
+  },
+  {
+    "title": "Microsoft Named Overall Leader in KuppingerCole AI-SPM Leadership Compass 2026",
+    "category": "Security & Compliance",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA]  - Microsoft's AI Security Posture Management capabilities across agents, identities, sensitive data, and cloud environments earned an Overall Leader designation in KuppingerCole's 2026 AI-SPM report. Useful context",
+    "emphasis": [
+      "AI"
+    ]
+  },
+  {
+    "title": "SMTP AUTH Basic Authentication Disabled by Default from Late January 2027",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[Broad] - Deadline: late January 2027 rollout begins. Run the SMTP AUTH Clients Submission report in the Exchange Admin Center to identify any accounts or devices still sending via Basic auth SMTP. Migrate remaining send"
+  },
+  {
+    "title": "Reset-ExchangeAspNetKeys Script Available for Post-Incident Key Rotation",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - If your on-premises Exchange Server has experienced any security incident that may have exposed the registry or configuration files, run the new Reset-ExchangeAspNetKeys.ps1 script to rotate ASP.NET ViewState keys"
+  },
+  {
+    "title": "Copilot in Edge: Browsing Data Personalization Requires Admin Policy",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - The Edge browsing data personalization feature for Copilot is off by default, but admins must actively enable the Edge policy before users can opt in. Decide your organization's posture on this feature and documen"
+  },
+  {
+    "title": "Power Apps Premium Auto-Claim Policy Now Triggers on Copilot Managed Runtime",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "[GA] - If you have an active auto-claim policy for Power Apps Premium, review it now. App launches on Copilot Managed Runtime will begin triggering license assignment for users not covered by a spending policy, which cou"
+  },
+  {
+    "title": "CVE-2026-153200: Use After Free in Ruby - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.8. Use-after-free in the Ruby component of Chromium, ingested by Microsoft Edge. Ensure Edge is updated to the latest Chromium-aligned build; check Google Chrome Releases for the "
+  },
+  {
+    "title": "CVE-2026-153201: Incorrect Authorization in Core - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 4.3. Incorrect authorization in Chromium Core, addressed in the latest Edge Chromium build. Update Edge to the current release."
+  },
+  {
+    "title": "CVE-2026-153202: Use After Free in DOM - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.8. Use-after-free in the DOM component of Chromium. Update Edge to the latest Chromium-aligned build."
+  },
+  {
+    "title": "CVE-2026-153096: Type Confusion in V8 - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.8. Type confusion in V8, the JavaScript engine in Chromium, is a class of vulnerability with a history of exploitation. Prioritize this update; ensure Edge is on the latest availa"
+  },
+  {
+    "title": "CVE-2026-153097: Use After Free in UI - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.3. Use-after-free in the Chromium UI layer. Update Edge to the current release."
+  },
+  {
+    "title": "CVE-2026-153203: Use After Free in Loader - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.8. Use-after-free in the Chromium Loader component. Update Edge to the latest Chromium-aligned build."
+  },
+  {
+    "title": "CVE-2026-153204: Use After Free in Geometry - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.8. Use-after-free in the Chromium Geometry component. Update Edge to the current release."
+  },
+  {
+    "title": "CVE-2026-153205: Incorrect Authorization in Workers - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 6.5. Incorrect authorization in Chromium Workers. Update Edge to the latest available build."
+  },
+  {
+    "title": "CVE-2026-153206: Incorrect Authorization in FileSystem - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.3. Incorrect authorization in the Chromium FileSystem component. Update Edge to the current release."
+  },
+  {
+    "title": "CVE-2026-153208: Use After Free in Fullscreen - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.3. Use-after-free in the Chromium Fullscreen component. Update Edge to the latest Chromium-aligned build."
+  },
+  {
+    "title": "CVE-2026-153209: Missing Authorization in MediaCapture - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 4.3. Missing authorization in Chromium MediaCapture. Update Edge to the current release."
+  },
+  {
+    "title": "CVE-2026-153210: Incorrect Authorization in Canvas - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 4.3. Incorrect authorization in the Chromium Canvas component. Update Edge to the latest available build."
+  },
+  {
+    "title": "CVE-2026-153211: Use After Free in ViewTransitions - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 8.8. Use-after-free in Chromium ViewTransitions. Update Edge to the current release."
+  },
+  {
+    "title": "CVE-2026-153212: Uninitialized Resource in ServiceWorker - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 6.5. Uninitialized resource in Chromium ServiceWorker. Update Edge to the latest Chromium-aligned build."
+  },
+  {
+    "title": "CVE-2026-153213: Improper Initialization in Simple - Microsoft Edge (Chromium)",
+    "category": "Action Required",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Severity: not yet rated by MSRC · CVSS 6.5. Improper initialization in a Chromium Simple component. Update Edge to the current release."
+  },
+  {
+    "title": "MCP Server Discovery Concept Article Added to Entra Docs",
+    "category": "Documentation Updates",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Microsoft has added a new concept article on MCP (Model Context Protocol) server discovery to the Entra documentation, along with a new \"AI Discovery and Insights\" TOC group, signaling that Entra's AI identity surface ar"
+  },
+  {
+    "title": "New Guidance on Blocking High-Risk Service Principals",
+    "category": "Documentation Updates",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Entra docs have been updated to include a dedicated section on how to identify and block high-risk service principals, a gap that previously required admins to piece together guidance from multiple articles."
+  },
+  {
+    "title": "Entra Cloud Firewall: GA for Windows and Mobile Clients, macOS Remains in Preview",
+    "category": "Documentation Updates",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "The Global Secure Access Cloud Firewall documentation now reflects that the feature has reached GA for Windows and mobile clients, while macOS support remains in preview. Update your deployment plans accordingly if macOS"
+  },
+  {
+    "title": "Weak and Common Password User Risk Detection Now Documented",
+    "category": "Documentation Updates",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "Entra ID Protection docs now explicitly document the weak or common password user risk detection signal, clarifying what triggers it and how it feeds into risk-based Conditional Access policies."
+  },
+  {
+    "title": "Native Authentication API V2 Docs Updated for General Availability",
+    "category": "Documentation Updates",
+    "date": "2026-12-22",
+    "url": "/posts/2026-12-22/",
+    "snippet": "The Native Authentication API V2 documentation has been updated to reflect its GA status, including revised prerequisites and updated code samples. Developers building custom authentication flows on External ID should re"
+  },
+  {
     "title": "CVE-2026-145693 Exchange SE Spoofing - Actively Exploited:",
     "category": "Top 5",
     "date": "2026-12-15",
