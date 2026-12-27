@@ -10,18 +10,8 @@ changed default can land as a doc revision with no announcement anywhere
 else — this is a blind spot the announcement-based sources structurally
 can't catch. Tracking commits to the actual doc source repos catches it.
 
-Repo/path mapping (DOC_SOURCES below) was derived by reading each product's
-Learn "what's new" page's own `github_feedback_content_git_url` /
-`original_content_git_url` meta tags — the fastest and most reliable way to
-find where a product's docs really live. GitHub's repo search and manual
-browsing both proved unreliable for this (repo naming has no consistent
-pattern, and some products' content lives inside a large shared repo under
-a specific subfolder rather than their own repo). See the
-project_mww_github_docs_repo_mapping memory for the full research trail,
-dead ends, and one real structural gap: Purview has no public GitHub
-mirror at all (its Learn page metadata points only to the private
-Purview-pr repo), so Security & Compliance doc-tracking only ever covers
-Defender.
+Repo/path mapping (DOC_SOURCES below): only repos confirmed to exist. Products
+without one are covered by learn_updates.py.
 
 Noise filtering happens in two layers:
   1. Cheap, deterministic pre-filter here (bot authors, known sync/merge
@@ -55,6 +45,8 @@ from pathlib import Path
 import requests
 from dotenv import load_dotenv
 
+import learn_updates
+
 log = logging.getLogger(__name__)
 
 # scraper.py (this module's normal caller) never loads dotenv itself, since
@@ -78,29 +70,13 @@ GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
 # omitted, which avoids hardcoding a branch name that could be wrong (some
 # of these repos default to "main", others to "public"; letting GitHub
 # resolve it removes an entire class of silent-wrong-branch bugs).
-# 2026-07-28: windows365, OfficeDocs-SharePoint, OfficeDocs-Exchange,
-# OfficeDocs-SkypeForBusiness, and viva were all confirmed DEAD — none of
-# these repos exist publicly anymore (verified by browsing
-# github.com/orgs/MicrosoftDocs/repositories directly, not just an API
-# response, to rule out a rate-limit false negative). Their Learn pages'
-# github_feedback_content_git_url metadata still points to these names,
-# which is what the original repo mapping trusted — that metadata is
-# apparently not a reliable existence check, just a template GitHub's
-# publishing pipeline generates without verifying the target still exists.
-# Checked whether this content moved into the microsoft-365-docs monorepo
-# instead: it didn't, that repo only has two real content folders (copilot/
-# and microsoft-365/), neither of which is SharePoint/Exchange/Teams/Viva.
-# Net effect: Collaboration & Productivity and Employee Experience have NO
-# working Documentation Updates source right now, and Endpoint & Device
-# Management lost its Windows 365 source (Intune/Autopilot via memdocs
-# still work). Re-research where these products' public doc source repos
-# actually live (if anywhere) is a real follow-up, not done here.
+# 2026-12-27: memdocs, defender-docs and microsoft-365-docs all return 404, and
+# no public replacement was found for Intune, Defender or Purview. Those, and
+# the products that never had a public repo, now come from learn_updates.py.
 DOC_SOURCES = [
     {"pillar": "Identity & Access", "repo": "MicrosoftDocs/entra-docs", "path": None},
-    {"pillar": "Endpoint & Device Management", "repo": "MicrosoftDocs/memdocs", "path": "intune"},
-    {"pillar": "Endpoint & Device Management", "repo": "MicrosoftDocs/memdocs", "path": "autopilot"},
-    {"pillar": "AI & Copilot", "repo": "MicrosoftDocs/microsoft-365-docs", "path": "copilot"},
-    {"pillar": "Security & Compliance", "repo": "MicrosoftDocs/defender-docs", "path": None},
+    # Covers Copilot extensibility and APIs. Admin docs come from Learn.
+    {"pillar": "AI & Copilot", "repo": "MicrosoftDocs/m365copilot-docs", "path": None},
 ]
 
 # ── Noise filtering ──────────────────────────────────────────────────────────
@@ -275,6 +251,10 @@ def fetch_all_doc_updates(
                 "repo": source["repo"],
             }
             results.setdefault(source["pillar"], []).append(item)
+
+    # Products with no public doc repo come from Microsoft Learn instead.
+    for pillar, items in learn_updates.fetch_all_learn_updates(days=days, since=since, until=until).items():
+        results.setdefault(pillar, []).extend(items)
 
     return results
 

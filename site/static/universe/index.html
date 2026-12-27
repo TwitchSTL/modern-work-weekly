@@ -592,7 +592,7 @@
     </div>
     <canvas id="dp-canvas" width="308" height="150"></canvas>
     <div class="gp-summary" id="dp-summary"></div>
-    <div class="gp-footer">Doc-commit-derived items surfaced per week for this pillar</div>
+    <div class="gp-footer">Documentation updates surfaced per week for this pillar</div>
   </div>
 
   <div id="focus-panel" class="neon-card">
@@ -724,7 +724,15 @@
   const DOCS_NODES = PILLARS.map(p => {
     const table = DOCS_REAL[p.name] || {};
     const weekly = WEEKS.map(week => ({ week, count: table[week] || 0 }));
-    return { pillar: p.name, total: weekly.reduce((a, w) => a + w.count, 0), weekly };
+    // Weeks without a working doc source are untracked, not zero. '' means never had one.
+    const gapFrom = { 'Collaboration & Productivity': '', 'AI & Copilot': '', 'Employee Experience': '',
+      'Endpoint & Device Management': '2026-09-09', 'Security & Compliance': '2026-09-09' }[p.name];
+    if (gapFrom !== undefined) {
+      const back = weekly.find(w => w.week >= gapFrom && w.count > 0);
+      weekly.forEach(w => { if (w.week >= gapFrom && !(back && w.week >= back.week)) w.tracked = false; });
+    }
+    return { pillar: p.name, total: weekly.reduce((a, w) => a + w.count, 0), weekly,
+      trackedWeeks: weekly.filter(w => w.tracked !== false) };
   });
 
   const EDGES = [
@@ -1571,7 +1579,7 @@
     ctx.lineTo(xAt(weekly.length - 1), h); ctx.closePath();
     ctx.fillStyle = color + "22"; ctx.fill();
     ctx.beginPath(); ctx.strokeStyle = color; ctx.lineWidth = 1.5;
-    weekly.forEach((d, i) => { const x = xAt(i), y = yAt(d.count); i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y); });
+    weekly.forEach((d, i) => { if (d.tracked === false) return; const x = xAt(i), y = yAt(d.count); i === 0 || weekly[i - 1].tracked === false ? ctx.moveTo(x, y) : ctx.lineTo(x, y); });
     ctx.stroke();
   }
 
@@ -1584,9 +1592,10 @@
         `<div class="fly-tag">📄 Documentation Updates</div>` +
         `<div class="fly-pillar" style="color:${glowColor};--mc:${glowColor}"><span class="kdot ring"></span>${pillar.name}</div>` +
         `<canvas class="fly-spark" width="220" height="32"></canvas>` +
-        `<div class="fly-total">${docNode.total} doc items surfaced across ${WEEKS.length} weeks</div>` +
+        `<div class="fly-total">${docNode.trackedWeeks.length ? `${docNode.total} doc items surfaced across ${docNode.trackedWeeks.length} tracked weeks` : "Not tracked yet"}</div>` +
         `<div class="fly-hint">Click for the weekly detail →</div>`;
-      drawSparkline(flyout.querySelector(".fly-spark"), docNode.weekly, glowColor);
+      if (docNode.trackedWeeks.length) drawSparkline(flyout.querySelector(".fly-spark"), docNode.weekly, glowColor);
+      else flyout.querySelector(".fly-spark").style.display = "none";
     } else {
       const node = hit.userData.node;
       const rank = pillarRank[node.tag];
@@ -1935,11 +1944,11 @@
 
     ctx.strokeStyle = color; ctx.lineWidth = 2;
     ctx.beginPath();
-    weekly.forEach((d, i) => { const x = xAt(i), y = yAt(d.count); i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y); });
+    weekly.forEach((d, i) => { if (d.tracked === false) return; const x = xAt(i), y = yAt(d.count); i === 0 || weekly[i - 1].tracked === false ? ctx.moveTo(x, y) : ctx.lineTo(x, y); });
     ctx.stroke();
 
     ctx.fillStyle = color;
-    weekly.forEach((d, i) => { ctx.beginPath(); ctx.arc(xAt(i), yAt(d.count), 2.2, 0, Math.PI * 2); ctx.fill(); });
+    weekly.forEach((d, i) => { if (d.tracked === false) return; ctx.beginPath(); ctx.arc(xAt(i), yAt(d.count), 2.2, 0, Math.PI * 2); ctx.fill(); });
 
     // Round 6: this used to also draw a tiny "peak: N" text label right on
     // the canvas — at 9px it was nearly illegible, and it was pure
@@ -1956,7 +1965,7 @@
       const hx = xAt(hoverIdx), hy = yAt(weekly[hoverIdx].count);
       ctx.strokeStyle = "#e6edf3"; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.arc(hx, hy, 4, 0, Math.PI * 2); ctx.stroke();
-      const label = `${shortWeekLabel(weekly[hoverIdx].week)}: ${weekly[hoverIdx].count}`;
+      const label = `${shortWeekLabel(weekly[hoverIdx].week)}: ${weekly[hoverIdx].tracked === false ? "not tracked" : weekly[hoverIdx].count}`;
       ctx.font = "10px sans-serif";
       const labelW = ctx.measureText(label).width + 10;
       let boxX = hx + 8, boxY = hy - 22;
@@ -2022,9 +2031,18 @@
     document.getElementById("dp-pillar").style.color = currentDocsColor;
     docsPanel.classList.add("open");
     graphPanel.classList.remove("open");
-    currentDocsWeekly = docNode.weekly;
-    drawLineChart(dpCtx, dpCanvas, currentDocsWeekly, currentDocsColor, null);
-    renderTrendSummary(document.getElementById("dp-summary"), currentDocsWeekly);
+    const summary = document.getElementById("dp-summary");
+    dpCanvas.style.display = docNode.trackedWeeks.length ? "" : "none";
+    if (docNode.trackedWeeks.length) {
+      currentDocsWeekly = docNode.weekly;
+      drawLineChart(dpCtx, dpCanvas, currentDocsWeekly, currentDocsColor, null);
+      renderTrendSummary(summary, docNode.trackedWeeks);
+      const gaps = docNode.weekly.length - docNode.trackedWeeks.length;
+      if (gaps) summary.innerHTML += `<br>${gaps} weeks not tracked`;
+    } else {
+      currentDocsWeekly = null;
+      summary.textContent = "Not tracked: no documentation source was available for this pillar.";
+    }
     layoutRightPanels();
   }
   document.getElementById("dp-close").addEventListener("click", () => {
