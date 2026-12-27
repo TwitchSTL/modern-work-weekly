@@ -83,7 +83,7 @@ def main():
     announcement_path = None
     try:
         top5 = digest.extract_top5(content)
-        ann_prompt = digest.build_announcement_prompt(top5, week_of, content)
+        ann_prompt = digest.build_announcement_prompt(top5, week_of, content, digest._linkedin_hook(li_content))
         ann_content = digest.clean_dashes(digest.call_claude_announcement(ann_prompt))
         tags = digest.extract_post_tags(content)
         hashtag_source = f"{ann_content}\n{li_content}"

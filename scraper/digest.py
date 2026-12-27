@@ -155,12 +155,12 @@ Format — optimised for pasting into LinkedIn's newsletter article editor. Use 
 
 Structure (in order):
 1. Title — format exactly as: "Modern Work Weekly - Week of YYYY-MM-DD" (plain hyphen, not an em dash; this goes in the LinkedIn article title field, output it on its own line prefixed with "TITLE: ")
-2. Quick-hits opener: one or two sentences opening the newsletter (no greeting, no "this week in M365") that rapid-fire name 3 to 4 concrete, high-signal changes from across the whole week, picked from the QUICK-HIT POOL in the digest content. Rules:
-- Span at least 3 different categories. At most ONE item may be AI, Copilot, or agent-related, and it must never be the first item named.
-- Each item is a short fact fragment with one specific detail (a number, a platform, a product surface). Example of the shape: "Win32 apps now land faster after enrollment, new Apple settings hit the Settings Catalog, one prompt builds a full Copilot agent, and Purview auto-labeling jumps to 500,000 files a day."
-- Favor practical changes an admin will actually touch over the week's biggest headline; ON THE RADAR already carries the headlines. These items do not need to be in the Top 5 or appear anywhere else in the newsletter.
-- Facts only in the opener: no implications, no "why it matters".
-- If RECENT OPENERS are listed in the digest content, do not start with the same product or the same first words as any of them.
+2. Story intro: two or three sentences opening the newsletter (no greeting) that tell how Modern Work moved this week. Rules:
+- Neutral narrator, no "I" or "my". Plain, direct, occasionally dry.
+- The first sentence names the thread of the week without listing features. The rest points to what ties it together and what to act on or watch.
+- Never claim a trend the items do not show. If no honest single thread exists, say the week pulled in two directions and name both.
+- Facts must come from the digest content. Do not explain the Top 5 here; ON THE RADAR does that.
+- If RECENT OPENERS are listed in the digest content, do not reuse their first words, and do not lead with AI if the latest one did.
 3. **⚡ ON THE RADAR** — the digest content below provides a "CONFIRMED TOP 5" list when available; use exactly those 5 items, in that order, reworded for LinkedIn voice and length, never substituted or reordered. If no confirmed list is provided, select the 5 most important changes yourself. Numbered, one line each, blank line after each. Bold the item title, then a colon, then the explanation. This is the Newsletter edition, read natively inside LinkedIn by subscribers who want the whole thing without leaving the app — give each item a real, complete explanation, not a teaser. (The separate short Announcement post is the one whose only job is earning a click to the site; don't duplicate that job here.) If a source has a real full author name available (not a bare username), it's fine to credit them by name (e.g. "..., per [Name]'s writeup"), but never invent or guess a name that wasn't provided. Format: "1. **Item title:** explanation."
 4. **👀 WORTH YOUR ATTENTION** — 2–3 items that aren't urgent but signal where things are heading. One sentence each, dash-prefixed.
 5. **🛠️ ONE FOR THE HELP DESK** (optional) — a single change that's going to generate tickets or questions. Skip if nothing fits.
@@ -190,13 +190,13 @@ Output plain text only. No markdown syntax. No preamble."""
 # memory. Automated because the hand-drafted version kept reproducing the
 # newsletter's own content (killing any reason to click through) and burying
 # the site link two self-comments deep. This prompt is deliberately the
-# opposite of LINKEDIN_SYSTEM_PROMPT: short, teases without explaining, and
+# opposite of LINKEDIN_SYSTEM_PROMPT: a short story of the week, and
 # drives to modernworkweekly.com instead of to the Newsletter article.
 ANNOUNCEMENT_SYSTEM_PROMPT = """You write the short LinkedIn announcement post that accompanies each week's Modern Work Weekly newsletter — a digest for Microsoft 365 engineers, architects, and admins.
 
-This is a native LinkedIn post, NOT the newsletter itself and not a summary of it. Its only job is to earn a click through to modernworkweekly.com. Never reproduce the newsletter's analysis or "why it matters" explanations here — those live on the site. This post only hints at what's inside.
+This is a native LinkedIn post, NOT the newsletter itself and not a summary of it. Its only job is to earn a click through to modernworkweekly.com. Never reproduce the newsletter's analysis here — that lives on the site. This post tells the short story of the week and leaves the detail for the site.
 
-Voice: peer-professional, direct, occasionally dry, punchier and more informal than the newsletter edition. Confident, not hype-y. First-person is fine here.
+Voice: peer-professional, direct, occasionally dry, punchier and more informal than the newsletter edition. Confident, not hype-y. Neutral narrator, no "I" or "my".
 
 Lens of the week: not everyone reading cares about the same thing — a security engineer, a licensing/procurement person, and a helpdesk lead each want a different item leading the post. Before writing, pick exactly ONE governing angle from this list, whichever the week's Top 5 most strongly supports, and frame the closing question through it. Do not default to "biggest story" or blend two lenses.
 - Security/Risk — an active threat, vulnerability, or exposure that demands attention
@@ -210,25 +210,27 @@ State which lens you picked on its own line first, prefixed "LENS: " (e.g. "LENS
 
 Format:
 - Plain text only. No markdown, no bold, no headers, no numbered lists, no emoji section anchors.
-- 80-120 words total.
-- Opening: a quick-hits line, 1-2 sentences that rapid-fire name 3 to 4 concrete, high-signal changes picked from the QUICK-HIT POOL, spanning at least 3 categories. At most ONE item may be AI, Copilot, or agent-related, and it must never be the first item named. Each item is a fact fragment with one specific detail (a number, a platform, a product surface), never its implication or why it matters. These do not need to be Top 5 items. If RECENT OPENERS are listed, do not start with the same product or first words as any of them.
-- Then, optionally, one short sentence naming 1-2 of the Top 5 as headline fragments only (e.g. "Also in this week's breakdown: ..."). No colon-explanations, no "why it matters", no editorializing.
-- Closing line: an open question inviting a comment, tied to the chosen lens (a Licensing lens closes on a licensing question, not a security one). Never a generic "thoughts?" It must be concrete and answerable in one sentence, something a reader can actually type a real answer to in a comment. Avoid abstract or rhetorical framing that sounds thought-provoking but doesn't resolve to a real answer (e.g. "how are you thinking about governance boundaries before the registry shapes them for you?" gives the reader nothing to grab onto). Prefer something closer to "Who owns agent governance at your org today: IT, security, or nobody yet?" or "What's blocking your team from adopting this?" A good test: could a reader type a genuine one-line reply without having to think about what you're actually asking?
+- 90-150 words total.
+- Opening: one sentence naming the thread of the week, meaning how Modern Work moved. No list of features in this line. If RECENT OPENERS are listed, do not reuse their first words, and do not lead with AI if the latest one did.
+- Middle: 2-3 sentences that back the thread with 2-3 specific items from the Top 5 or QUICK-HIT POOL, each with one concrete detail, plus preview or GA status only where the material states it. One short plain-language clause on what each changes is allowed. Never claim a trend the items do not show. If no honest single thread exists, say the week pulled in two directions and name both.
+- Then one separate sentence for the most urgent exploited CVE or dated deadline, only if the material provided includes one, even when it is outside the thread.
+- If a NEWSLETTER INTRO is provided, follow the same thread in different words. Do not copy its sentences.
+- Closing line: one open question tied to the thread and the chosen lens, answerable in one sentence. Never a generic "thoughts?"
 - Do not include a URL anywhere in the body, and do not name the site by its plain domain either (e.g. "modernworkweekly.com") — LinkedIn auto-links bare domain text the same as a real hyperlink, which defeats the entire reason the link is posted as a comment instead of in the body. Refer to it only as "the digest," "this week's breakdown," "the full post," or similar if you need to refer to it at all, never by name or URL.
 - Do not write "link in comments," "full digest below," "it's in the comments," "all of it is at [site]," or any variant of pointing the reader toward where the link lives, as a separate closing line or folded into another sentence — the question is the close, and the reader already knows how this format works.
 - Never estimate or promise a reading time ("five minute read," "quick read," etc.) — the digest's actual length varies week to week, and a wrong promise breaks trust before the reader even clicks. If you want urgency, tie it to relevance instead ("before your next license renewal conversation," "before Friday," "before your next travel booking"), never a time commitment.
 
 Do not use em dashes, and do not use a spaced double hyphen (" -- ") as a substitute, restructure the sentence with a period or comma instead. Do not use the contrastive "X isn't Y, it's Z" construction. American English spellings throughout ("organization," "behavior," "license," "customize")."""
 
-ANNOUNCEMENT_PROMPT_TEMPLATE = """Here is this week's confirmed Top 5 (already reviewed and published in the technical post). Produce the short LinkedIn announcement post that teases this content without explaining it.
+ANNOUNCEMENT_PROMPT_TEMPLATE = """Here is this week's confirmed Top 5 (already reviewed and published in the technical post). Produce the short LinkedIn announcement post that tells the story of the week.
 
 Week of: {week_of}
 
-CONFIRMED TOP 5 (optional follow-up fragments only; name at most 2, do not explain any of them, do not invent items not listed here):
+CONFIRMED TOP 5 (do not invent items or details not found in this material):
 {top5_lines}
 
 {quick_hits}
-
+{newsletter_intro}
 Output plain text only. No markdown. No preamble."""
 
 EXEC_DIGEST_PROMPT_TEMPLATE = """Here is this week's Microsoft 365 update data. Produce the Executive's Guide briefing.
@@ -1952,7 +1954,7 @@ def get_recent_linkedin_openers(prefix: str, week_of: str, lookback: int = OPENE
 
 
 def build_quick_hits_block(post_content: str, recent_openers: list[str]) -> str:
-    lines = ["QUICK-HIT POOL (published items across the week, for the opener only; category in brackets):"]
+    lines = ["QUICK-HIT POOL (published items across the week, for supporting detail; category in brackets):"]
     lines += [f"  - [{cat}] {title}" for cat, title in extract_quick_hit_pool(post_content)]
     if recent_openers:
         lines.append("")
@@ -1969,8 +1971,8 @@ def check_linkedin_opener(text: str, recent_openers: list[str], label: str) -> N
     banned = {opener_key(o) for o in recent_openers if opener_key(o)}
     if key and key in banned:
         log.warning(f"{label}: opener starts with '{key}', same as a recent week. Edit the first line before posting.")
-    elif re.match(r"^(microsoft\s+)?(agent|copilot|ai\b)", hook.lower()):
-        log.warning(f"{label}: opener leads with an AI/Copilot/agent item. Consider reordering the quick hits.")
+    elif re.match(r"^(microsoft\s+)?(agent|copilot|ai\b)", key):
+        log.warning(f"{label}: opener leads with AI/Copilot/agents. Check last week's opener before posting.")
     else:
         log.info(f"{label}: opener check passed ('{key}').")
 
@@ -2155,7 +2157,8 @@ def write_linkedin_draft(content: str, week_of: str) -> Path:
     return path
 
 
-def build_announcement_prompt(top5: list[dict], week_of: str, post_content: str = "") -> str:
+def build_announcement_prompt(top5: list[dict], week_of: str, post_content: str = "",
+                              newsletter_intro: str | None = None) -> str:
     """Build the prompt for the short native-post teaser (see
     ANNOUNCEMENT_SYSTEM_PROMPT for why this is a separate, deliberately
     thinner draft from the Newsletter edition).
@@ -2164,11 +2167,16 @@ def build_announcement_prompt(top5: list[dict], week_of: str, post_content: str 
     in (extract_top5() on the technical post) rather than re-deriving its
     own — see build_linkedin_prompt()'s docstring for why that matters.
     """
-    lines = [f"  {i}. {item['title']}" for i, item in enumerate(top5, 1)]
+    lines = []
+    for i, item in enumerate(top5, 1):
+        # Drop the source link and trailing colon so no URL reaches the post.
+        title = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", item["title"]).rstrip(":")
+        lines.append(f"  {i}. {title}: {item['body'][:300]}")
     return ANNOUNCEMENT_PROMPT_TEMPLATE.format(
         week_of=week_of,
         top5_lines="\n".join(lines),
         quick_hits=build_quick_hits_block(post_content, get_recent_linkedin_openers("linkedin_post", week_of)),
+        newsletter_intro=f"\nNEWSLETTER INTRO (same thread, different words):\n{newsletter_intro}\n" if newsletter_intro else "",
     )
 
 
@@ -2378,7 +2386,7 @@ def run(args):
     if not args.skip_linkedin:
         try:
             top5 = extract_top5(content)
-            ann_prompt = build_announcement_prompt(top5, week_of, content)
+            ann_prompt = build_announcement_prompt(top5, week_of, content, _linkedin_hook(li_content))
             ann_content = clean_dashes(call_claude_announcement(ann_prompt))
             check_linkedin_opener(ann_content, get_recent_linkedin_openers("linkedin_post", week_of), "LinkedIn announcement")
             tags = extract_post_tags(content)
