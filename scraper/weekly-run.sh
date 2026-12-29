@@ -54,6 +54,10 @@ log "Running digest..."
 python3 "$SCRAPER_DIR/digest.py" >> "$LOG" 2>&1
 log "Digest done"
 
+# Add Microsoft Learn page updates in code; the model drops them. Never fatal.
+log "Adding documentation pages..."
+python3 "$SCRAPER_DIR/add_doc_pages.py" >> "$LOG" 2>&1 || log "WARNING: adding documentation pages failed"
+
 # Regenerate the Tag Universe globe's data from the just-published posts
 log "Regenerating Tag Universe graph..."
 python3 "$SCRAPER_DIR/generate_graph.py" >> "$LOG" 2>&1
