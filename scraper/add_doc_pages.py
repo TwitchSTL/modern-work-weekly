@@ -21,6 +21,9 @@ log = logging.getLogger(__name__)
 
 POSTS = Path(__file__).resolve().parent.parent / "site" / "content" / "posts"
 HEADING = "## Documentation Updates"
+GLUED_HEADING = re.compile(
+    r"^[^.!?:;,]{10,100}? (?=(?:Learn|Find|Use|For|This article|Microsoft Defender provides)\b)"
+)
 
 
 def _plain(text):
@@ -34,6 +37,9 @@ def _first_sentence(summary, title):
     text = _plain(summary)
     if text.startswith(title):  # many summaries open by repeating the heading
         text = text[len(title):].lstrip(" :.-")
+    text = re.sub(r"^Summary\s+", "", text)
+    # Some summaries run a page heading straight into the first sentence.
+    text = GLUED_HEADING.sub("", text)
     m = re.match(r"(.{20,200}?[.!?])(\s|$)", text)
     if m:
         sentence = m.group(1)
@@ -41,7 +47,9 @@ def _first_sentence(summary, title):
         sentence = f"{text}."
     else:
         return ""
-    return "" if "..." in sentence else sentence
+    # "..." or an open bracket means the summary was cut off mid-thought.
+    cut_off = "..." in sentence or sentence.count("(") != sentence.count(")")
+    return "" if cut_off else sentence
 
 
 def _line(item):
