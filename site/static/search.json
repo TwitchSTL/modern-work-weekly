@@ -1,5 +1,332 @@
 [
   {
+    "title": "Storm-3429 abuses Ivanti integration credentials for Graph reconnaissance and mailbox access:",
+    "category": "Top 5",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "This is an active, named threat actor campaign, not a theoretical risk. Storm-3429 is using valid app secrets tied to Ivanti integrations to authenticate to Entra and run Microsoft Graph queries against mailboxes. If you"
+  },
+  {
+    "title": "Power Automate for desktop MCP server enters public preview:",
+    "category": "Top 5",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "This ships a Model Context Protocol server that lets external AI coding assistants - GitHub Copilot CLI, Claude Code, Cursor, and others - read and write Power Automate desktop flows directly. That's a new code-execution"
+  },
+  {
+    "title": "Copilot Studio workflow co-ownership and service principal support rolling out to GCC and GCC High:",
+    "category": "Top 5",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Two governance-relevant changes arrive in January (GCC) and February (GCC High): workflows can now be shared with co-owners for collaborative editing, and workflows can be owned by a service principal instead of a named "
+  },
+  {
+    "title": "SOCHealth table in advanced hunting (preview) surfaces automation health across Defender workloads:",
+    "category": "Top 5",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "The new SOCHealth table centralizes health records for automation actions and playbooks running in Microsoft Defender, covering what ran, whether it succeeded, and failure reasons. Pair this with the updated DisruptionAn"
+  },
+  {
+    "title": "Microsoft 365 Copilot connects to SharePoint Server via Copilot connectors (GA):",
+    "category": "Top 5",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Copilot can now query and manage documents sitting in on-premises SharePoint Server through Copilot connectors. If you have hybrid SharePoint estates, this unlocks Copilot grounding against on-prem content - but also mea"
+  },
+  {
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "category": "Identity & Access",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA]  - Any tenant with an Ivanti-linked OAuth app or app registration is a potential target: Storm-3429 is using those valid credentials to authenticate to Entra and conduct Graph-based mailbox reconnaissance. Audit you",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Outlook: Select a range of cells in a table column in received email on Outlook on the web and new Outlook for Windows",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - Column-range selection in received email tables lands in January 2027 for Outlook on the web and new Outlook for Windows. No admin action required; this is a UX improvement that resolves a long-standing friction p"
+  },
+  {
+    "title": "Dynamics 365 Contact Center: Personalized overflow and transfer experiences for DID overflows",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - Contact Center admins gain user-aware overflow logic for DID calls via Conversation Orchestration playbooks, including supervisor fallback and direct transfer to the user's Teams application. If you manage Dynamic"
+  },
+  {
+    "title": "Outlook: Quick Actions for Calendar Events",
+    "category": "Collaboration & Productivity",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - Long-pressing a calendar event in Outlook will surface a context menu for editing, duplicating, RSVPing, and managing events without opening the event detail view, arriving January 2027. No admin configuration req"
+  },
+  {
+    "title": "Behind the prompts: What agentic attackers' own conversations reveal",
+    "category": "AI & Copilot",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA]  - Microsoft's threat research team recovered and analyzed actual conversations between attackers and their AI agents, revealing that agentic attacks are cheaper to launch but frequently fail or behave unexpectedly.",
+    "emphasis": [
+      "SecOps"
+    ]
+  },
+  {
+    "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+    "category": "AI & Copilot",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - GCC High makers will be able to share workflows with co-owners for collaborative view, edit, and management starting February 2027. Review workflow connection permissions before sharing, as co-owners inherit acces"
+  },
+  {
+    "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+    "category": "AI & Copilot",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - The same co-ownership capability lands in GCC in January 2027. The same connection-permission review applies: validate that shared connections are scoped appropriately before distributing co-owner access."
+  },
+  {
+    "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+    "category": "AI & Copilot",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - February 2027 brings service principal ownership for workflows in GCC High, removing the dependency on a named user account for workflow lifecycle. Create your app registrations and test the ownership assignment m"
+  },
+  {
+    "title": "Copilot Studio: Service principal owner for workflows in GCC",
+    "category": "AI & Copilot",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - The GCC version of service principal ownership arrives in January 2027. Plan Entra app registrations now so workflows aren't tied to individual accounts at rollout."
+  },
+  {
+    "title": "Microsoft Copilot: Enable Microsoft 365 Copilot Integration with SharePoint Server",
+    "category": "AI & Copilot",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - Copilot connectors can now bridge Microsoft 365 Copilot to on-premises SharePoint Server for document query and management. Confirm that SharePoint Server permission boundaries and sensitivity configurations are i"
+  },
+  {
+    "title": "Microsoft Copilot: Connect M365 Copilot with PagerDuty via Copilot Connector",
+    "category": "AI & Copilot",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - Copilot can now surface PagerDuty escalation policies and on-call schedules through a Copilot Connector, GA as of December 2025. Useful for operations teams wanting on-call context without leaving Copilot; no admi"
+  },
+  {
+    "title": "Dynamics 365 Project Operations: Enable Scheduled Vendor Invoices Auto-Matching and Confirmation",
+    "category": "AI & Copilot",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - In dual-write async environments, vendor invoice line matching and confirmation now run on a schedule rather than triggering immediately on record creation in Dataverse. If you run Project Operations with async du"
+  },
+  {
+    "title": "Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+    "category": "AI & Copilot",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[Preview]  - The Power Automate for desktop MCP server in public preview allows external AI coding assistants to create, troubleshoot, and modify desktop flows via natural language. This is a new external-tooling access ",
+    "emphasis": [
+      "DevSecOps"
+    ]
+  },
+  {
+    "title": "Viva Glint: View and export deleted users",
+    "category": "Employee Experience",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - Glint service admins will gain a read-only view and export capability for deleted users, including deletion metadata, arriving February 2027. This directly supports auditing and HR reconciliation workflows; no use"
+  },
+  {
+    "title": "(Preview) SOCHealth table in advanced hunting",
+    "category": "Security & Compliance",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[Preview] - The SOCHealth table centralizes health records for Defender automation actions and playbooks, covering run status, success/failure outcomes, and failure reasons. Start building queries against this table now "
+  },
+  {
+    "title": "(Preview) DisruptionAndResponseEvents table now logs attack disruption action outcomes",
+    "category": "Security & Compliance",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[Preview] - New AlertId and FailureReason columns in DisruptionAndResponseEvents let you trace every automatic attack disruption request back to its triggering alert and understand why actions were skipped or failed. Com"
+  },
+  {
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js (CVE-2026-143945)",
+    "category": "Security & Compliance",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA]  - This vulnerability allows unauthenticated attackers to crash Node.js apps and, under specific conditions, achieve remote code execution. If your environment runs Node.js-based apps or APIs - including custom conn",
+    "emphasis": [
+      "DevSecOps"
+    ]
+  },
+  {
+    "title": "New Security Skilling Sessions on AI Skills Navigator",
+    "category": "Security & Compliance",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - Seven new on-demand Microsoft Security Skilling Sessions are available on AI Skills Navigator, covering AI-era threats, identity protection for agents, and data security. Worth sharing with SOC and identity engine"
+  },
+  {
+    "title": "Microsoft Edge: PDF Viewer Performance Improvement and Minor Visual Updates",
+    "category": "Security & Compliance",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "[GA] - Edge's PDF viewer gets performance and visual consistency improvements aligning its UI with the broader browser shell, targeted for February 2027. No admin action needed; note this in your Edge update communicatio"
+  },
+  {
+    "title": "CVE-2026-85809 - Windows Routing and Remote Access Service (RRAS) Remote Code Execution",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 9.8 - Acknowledgment update only this cycle, but a CVSS 9.8 RCE in RRAS warrants confirming your patch state from the original fix cycle. Verify RRAS is patched or disabled on systems where it's not need"
+  },
+  {
+    "title": "CVE-2026-85814 - Microsoft Windows Media Foundation Remote Code Execution",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 9.8 - Acknowledgment update only, but CVSS 9.8 RCE in Windows Media Foundation affects any Windows system processing media content. Confirm original patch application; this component is broadly present a"
+  },
+  {
+    "title": "CVE-2026-69918 - Windows Core Messaging Elevation of Privilege",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 8.8 - Acknowledgment update only. EoP at CVSS 8.8 in Windows Core Messaging is worth verifying patch coverage on; confirm that the originating patch has been applied across your Windows fleet."
+  },
+  {
+    "title": "CVE-2026-70167 - Windows Domain Name Service Remote Code Execution",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 8.8 - Acknowledgment update only. RCE in the Windows DNS service at 8.8 is high impact for any server running DNS roles; validate patch status on DNS servers."
+  },
+  {
+    "title": "CVE-2026-70127 - Windows Domain Name Service Remote Code Execution",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 8.1 - Acknowledgment update only. Second DNS RCE this cycle; confirm patch coverage on DNS role servers as above."
+  },
+  {
+    "title": "CVE-2026-122920 - Windows Kernel Elevation of Privilege",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 7.8 - Acknowledgment update only. Kernel EoP at 7.8 is a standard patch verification item; confirm fleet coverage."
+  },
+  {
+    "title": "CVE-2026-83650 - Windows Media Elevation of Privilege",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 7.8 - Acknowledgment update only. EoP in Windows Media; verify patch state across workstations."
+  },
+  {
+    "title": "CVE-2026-85318 - Servicing Stack Updates Elevation of Privilege",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 7.8 - Acknowledgment update only. Servicing stack EoP affects the update mechanism itself; confirm SSU is current before applying other patches."
+  },
+  {
+    "title": "CVE-2026-85829 - Windows Wired AutoConfig Service Elevation of Privilege",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 7.8 - Acknowledgment update only. EoP in the wired 802.1X AutoConfig service; relevant for managed network environments using wired authentication."
+  },
+  {
+    "title": "CVE-2026-70252 - Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 7.0 - Acknowledgment update only. VHD driver EoP is relevant for Hyper-V hosts and any Windows system mounting VHDs; confirm patch coverage."
+  },
+  {
+    "title": "CVE-2026-72934 - Windows Program Compatibility Assistant Service Elevation of Privilege",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 7.0 - Acknowledgment update only. EoP in the Program Compatibility Assistant; standard patch verification applies."
+  },
+  {
+    "title": "CVE-2026-84018 - Windows Print Spooler Components Elevation of Privilege",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 7.0 - Acknowledgment update only. Print Spooler remains a high-value EoP target; confirm patching and audit whether Print Spooler is running on servers where it isn't required."
+  },
+  {
+    "title": "CVE-2026-85365 - Servicing Stack Updates Elevation of Privilege",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 7.0 - Acknowledgment update only. Second SSU EoP this cycle; ensure servicing stack is current on all managed devices."
+  },
+  {
+    "title": "CVE-2026-85834 - Windows TCP/IP Elevation of Privilege",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 7.0 - Acknowledgment update only. TCP/IP stack EoP affects all Windows systems; verify patch state across the fleet."
+  },
+  {
+    "title": "CVE-2026-96921 - Windows Message Queuing Queue Manager Information Disclosure",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Important · CVSS 5.5 - Acknowledgment update only. Information disclosure in MSMQ; relevant only for systems running the Message Queuing role. Confirm patch state if MSMQ is in use; consider disabling the role where it's"
+  },
+  {
+    "title": "Storm-3429 Ivanti credential abuse campaign",
+    "category": "Action Required",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Active threat actor campaign exploiting Ivanti-linked app registrations to perform Microsoft Graph mailbox reconnaissance. Audit all app registrations sourced from Ivanti integrations, rotate or revoke suspicious secrets"
+  },
+  {
+    "title": "SyncFabric exception documented for restricted administrative units",
+    "category": "Documentation Updates",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Microsoft has documented a SyncFabric-specific exception to restricted administrative unit behavior, clarifying a scope boundary that wasn't previously called out for environments using that sync mechanism."
+  },
+  {
+    "title": "SMS and voice migration guidance to Authenticator passwordless phone sign-in",
+    "category": "Documentation Updates",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "New documentation covers how to migrate users currently on SMS or voice authentication to Authenticator passwordless phone sign-in, relevant for organizations working through MFA modernization."
+  },
+  {
+    "title": "Linux private network connector preview documented; Windows connector guidance scoped",
+    "category": "Documentation Updates",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "The docs now cover the preview Linux private network connector for Global Secure Access, and Windows connector guidance has been updated to clarify its scope separately."
+  },
+  {
+    "title": "Native Android app support for passkey registration campaigns documented",
+    "category": "Documentation Updates",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Entra documentation now covers native Android app support for passkey registration campaigns, expanding the documented platform coverage for phishing-resistant credential rollouts."
+  },
+  {
+    "title": "Home network support documentation updated to GA",
+    "category": "Documentation Updates",
+    "date": "2026-12-29",
+    "url": "/posts/2026-12-29/",
+    "snippet": "Global Secure Access home network support guidance has been updated to reflect GA status, replacing earlier preview-scoped instructions."
+  },
+  {
     "title": "Intune Containment Policies for Local AI Agents:",
     "category": "Top 5",
     "date": "2026-12-22",
